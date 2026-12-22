@@ -198,6 +198,87 @@
     map.forEach((a,sec)=>spy.observe(sec));
   }
 
+  /* ---------- Thermostat dial ---------- */
+  $$('[data-dial]').forEach(dial=>{
+    const MIN=15, MAX=30, N=44, START=-130, SWEEP=260;
+    let value = parseFloat(dial.dataset.value) || 22;
+    const temp = $('.temp', dial);
+    const NS='http://www.w3.org/2000/svg';
+    const svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox','0 0 170 150'); svg.setAttribute('width','170'); svg.setAttribute('height','150');
+    svg.style.position='absolute'; svg.style.inset='0';
+    dial.insertBefore(svg, dial.firstChild);
+    const ticks=[];
+    for(let i=0;i<N;i++){
+      const a=(START + SWEEP*(i/(N-1)))*Math.PI/180, cx=85, cy=78, r1=58, r2=70;
+      const ln=document.createElementNS(NS,'line');
+      ln.setAttribute('x1', cx+Math.cos(a)*r1); ln.setAttribute('y1', cy+Math.sin(a)*r1);
+      ln.setAttribute('x2', cx+Math.cos(a)*r2); ln.setAttribute('y2', cy+Math.sin(a)*r2);
+      ln.setAttribute('stroke-width','3'); ln.setAttribute('stroke-linecap','round');
+      svg.appendChild(ln); ticks.push(ln);
+    }
+    const css=getComputedStyle(document.documentElement);
+    function paint(){
+      const frac=(value-MIN)/(MAX-MIN);
+      const on=Math.round(frac*(N-1));
+      const coral=css.getPropertyValue('--a-coral').trim()||'#d9694d';
+      const off=css.getPropertyValue('--soft').trim()||'#eee';
+      ticks.forEach((t,i)=>t.setAttribute('stroke', i<=on?coral:off));
+      temp.textContent=Math.round(value)+'°';
+    }
+    paint();
+    const tile=dial.closest('.tile');
+    if(tile){
+      const btns=$$('.ctl button', tile);
+      if(btns[0]) btns[0].addEventListener('click',()=>{ value=Math.max(MIN,value-1); paint(); });
+      if(btns[1]) btns[1].addEventListener('click',()=>{ value=Math.min(MAX,value+1); paint(); });
+    }
+    // repaint on theme change
+    new MutationObserver(()=>{ const c=getComputedStyle(document.documentElement);
+      const coral=c.getPropertyValue('--a-coral').trim(), off=c.getPropertyValue('--soft').trim();
+      const on=Math.round(((value-MIN)/(MAX-MIN))*(N-1));
+      ticks.forEach((t,i)=>t.setAttribute('stroke', i<=on?coral:off));
+    }).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  });
+
+  /* ---------- Audio waveform ---------- */
+  $$('[data-wave]').forEach(w=>{
+    const N=48, played=0.42;
+    for(let i=0;i<N;i++){
+      const bar=document.createElement('i');
+      const h=6+Math.abs(Math.sin(i*0.7))*22+Math.random()*6;
+      bar.style.height=Math.min(h,30)+'px';
+      if(i/N>played) bar.classList.add('q');
+      w.appendChild(bar);
+    }
+  });
+
+  /* ---------- Star rating ---------- */
+  $$('[data-stars]').forEach(group=>{
+    const stars=$$('svg', group); let rating=4;
+    function paint(n){ stars.forEach((s,i)=>s.classList.toggle('on', i<n)); }
+    stars.forEach((s,i)=>{
+      s.addEventListener('mouseenter',()=>paint(i+1));
+      s.addEventListener('click',()=>{ rating=i+1; paint(rating); });
+    });
+    group.addEventListener('mouseleave',()=>paint(rating));
+    paint(rating);
+  });
+
+  /* ---------- Product swatches ---------- */
+  $$('[data-swatches]').forEach(g=>{
+    const sw=$$('.swatch', g);
+    sw.forEach(s=>s.addEventListener('click',()=>{ sw.forEach(x=>x.classList.remove('sel')); s.classList.add('sel'); }));
+  });
+
+  /* ---------- OTP auto-advance ---------- */
+  $$('[data-otp]').forEach(row=>{
+    const ins=$$('input', row);
+    ins.forEach((inp,i)=>{
+      inp.addEventListener('input',()=>{ inp.value=inp.value.replace(/\D/g,'').slice(0,1); if(inp.value && ins[i+1]) ins[i+1].focus(); });
+      inp.addEventListener('keydown',e=>{ if(e.key==='Backspace' && !inp.value && ins[i-1]) ins[i-1].focus(); });
+    });
+  });
+
   /* ---------- Reveal ---------- */
   const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }),{threshold:.08});
   $$('.rv').forEach(el=>io.observe(el));
