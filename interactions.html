@@ -85,57 +85,99 @@
     <!-- ========== BUTTONS & ACTIONS ========== -->
     <section class="v-sec" id="actions">
       <div class="v-sec__head"><h2>Buttons &amp; actions</h2><p>The half-second after a click, finished.</p></div>
-      <div class="ix">
+      <div class="v-grid">
 
-        <article class="ix-card" data-filter data-name="Copy Button">
-          <div class="ix-card__stage"><button class="btn btn--secondary" data-copy="hello@interior.dev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy email</span></button></div>
-          <div class="ix-card__foot"><b>Copy Button</b><span>check on success</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Copy Button">
+          <div class="viewer__bar"><span class="viewer__name">Copy Button</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><button class="btn btn--secondary" data-copy="hello@interior.dev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy email</span></button></div>
+          <div class="viewer__code"><pre><code>&lt;button class="btn btn--secondary" data-copy="hello@interior.dev"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;rect x="9" y="9" width="13" height="13" rx="2"/&gt;&lt;path d="M5 15V5a2 2 0 0 1 2-2h10"/&gt;&lt;/svg&gt;&lt;span class="label"&gt;Copy email&lt;/span&gt;&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Loading Button">
-          <div class="ix-card__stage"><button class="btn btn--primary" data-ix-load>Publish</button></div>
-          <div class="ix-card__foot"><b>Loading Button</b><span>label changes, button stays put</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Loading Button">
+          <div class="viewer__bar"><span class="viewer__name">Loading Button</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><button class="btn btn--primary" data-ix-load>Publish</button></div>
+          <div class="viewer__code"><pre><code>&lt;button class="btn btn--primary" data-ix-load&gt;Publish&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Hold to Confirm">
-          <div class="ix-card__stage"><button class="btn btn--secondary hold" data-label="Workspace deleted">Hold to delete<span class="hold__fill"></span></button></div>
-          <div class="ix-card__foot"><b>Hold to Confirm</b><span>a moment to change your mind</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Hold to Confirm">
+          <div class="viewer__bar"><span class="viewer__name">Hold to Confirm</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><button class="btn btn--secondary hold" data-label="Workspace deleted">Hold to delete<span class="hold__fill"></span></button></div>
+          <div class="viewer__code"><pre><code>&lt;button class="btn btn--secondary hold" data-label="Workspace deleted"&gt;Hold to delete&lt;span class="hold__fill"&gt;&lt;/span&gt;&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Like Burst">
-          <div class="ix-card__stage"><button class="like" data-n="128"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/></svg><span class="like__n">128</span></button></div>
-          <div class="ix-card__foot"><b>Like Burst</b><span>even a second tap is considered</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Like Burst">
+          <div class="viewer__bar"><span class="viewer__name">Like Burst</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><button class="like" data-n="128"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/></svg><span class="like__n">128</span></button></div>
+          <div class="viewer__code"><pre><code>&lt;button class="like" data-n="128"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/&gt;&lt;/svg&gt;&lt;span class="like__n"&gt;128&lt;/span&gt;&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Ripple">
-          <div class="ix-card__stage"><button class="btn btn--primary ripple">Tap for ripple</button></div>
-          <div class="ix-card__foot"><b>Ripple</b><span>ink from the point of contact</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Ripple">
+          <div class="viewer__bar"><span class="viewer__name">Ripple</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><button class="btn btn--primary ripple">Tap for ripple</button></div>
+          <div class="viewer__code"><pre><code>&lt;button class="btn btn--primary ripple"&gt;Tap for ripple&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Icon Morph">
-          <div class="ix-card__stage"><button class="morph" aria-label="Toggle"><svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div>
-          <div class="ix-card__foot"><b>Icon Morph</b><span>menu ↔ close, cross-faded</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Icon Morph">
+          <div class="viewer__bar"><span class="viewer__name">Icon Morph</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><button class="morph" aria-label="Toggle"><svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div>
+          <div class="viewer__code"><pre><code>&lt;button class="morph" aria-label="Toggle"&gt;&lt;svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M3 6h18M3 12h18M3 18h18"/&gt;&lt;/svg&gt;&lt;svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M18 6L6 18M6 6l12 12"/&gt;&lt;/svg&gt;&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Press Depth">
-          <div class="ix-card__stage"><button class="btn btn--secondary press">Press me</button></div>
-          <div class="ix-card__foot"><b>Press Depth</b><span>a real downstroke</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Press Depth">
+          <div class="viewer__bar"><span class="viewer__name">Press Depth</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><button class="btn btn--secondary press">Press me</button></div>
+          <div class="viewer__code"><pre><code>&lt;button class="btn btn--secondary press"&gt;Press me&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Reaction Bar">
-          <div class="ix-card__stage"><div class="react">
+        <article class="viewer" data-viewer data-filter data-name="Reaction Bar">
+          <div class="viewer__bar"><span class="viewer__name">Reaction Bar</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="react">
             <button aria-label="Love"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/></svg></button>
             <button aria-label="Star"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></button>
             <button aria-label="Bolt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg></button>
             <button aria-label="Up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 14l5-5 5 5"/></svg></button>
             <button aria-label="Check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></button>
           </div></div>
-          <div class="ix-card__foot"><b>Reaction Bar</b><span>one pick, with a pop</span></div>
+          <div class="viewer__code"><pre><code>&lt;div class="react"&gt;
+            &lt;button aria-label="Love"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/&gt;&lt;/svg&gt;&lt;/button&gt;
+            &lt;button aria-label="Star"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/&gt;&lt;/svg&gt;&lt;/button&gt;
+            &lt;button aria-label="Bolt"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M13 2L3 14h7l-1 8 10-12h-7z"/&gt;&lt;/svg&gt;&lt;/button&gt;
+            &lt;button aria-label="Up"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M7 14l5-5 5 5"/&gt;&lt;/svg&gt;&lt;/button&gt;
+            &lt;button aria-label="Check"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;circle cx="12" cy="12" r="9"/&gt;&lt;path d="M8 12l3 3 5-6"/&gt;&lt;/svg&gt;&lt;/button&gt;
+          &lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Status Tag">
-          <div class="ix-card__stage"><button class="stag"><span class="d"></span><span class="stag__l">Draft</span></button></div>
-          <div class="ix-card__foot"><b>Status Tag</b><span>click to cycle state</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Status Tag">
+          <div class="viewer__bar"><span class="viewer__name">Status Tag</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><button class="stag"><span class="d"></span><span class="stag__l">Draft</span></button></div>
+          <div class="viewer__code"><pre><code>&lt;button class="stag"&gt;&lt;span class="d"&gt;&lt;/span&gt;&lt;span class="stag__l"&gt;Draft&lt;/span&gt;&lt;/button&gt;</code></pre></div>
         </article>
 
       </div>
@@ -144,51 +186,87 @@
     <!-- ========== FORMS & INPUTS ========== -->
     <section class="v-sec" id="forms">
       <div class="v-sec__head"><h2>Forms &amp; inputs</h2><p>Guidance that arrives exactly when it's useful.</p></div>
-      <div class="ix">
+      <div class="v-grid">
 
-        <article class="ix-card" data-filter data-name="Floating Label">
-          <div class="ix-card__stage"><div class="fl"><input id="fl1" type="text"><label for="fl1">Email address</label></div></div>
-          <div class="ix-card__foot"><b>Floating Label</b><span>label lifts, never hides</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Floating Label">
+          <div class="viewer__bar"><span class="viewer__name">Floating Label</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="fl"><input id="fl1" type="text"><label for="fl1">Email address</label></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="fl"&gt;&lt;input id="fl1" type="text"&gt;&lt;label for="fl1"&gt;Email address&lt;/label&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Inline Validation">
-          <div class="ix-card__stage col"><div class="iv"><input type="email" placeholder="you@email.com"><svg class="iv__ic ok-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 6"/></svg><svg class="iv__ic bad-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6L6 18M6 6l12 12"/></svg><div class="iv__msg"></div></div></div>
-          <div class="ix-card__foot"><b>Inline Validation</b><span>checked as you type</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Inline Validation">
+          <div class="viewer__bar"><span class="viewer__name">Inline Validation</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="iv"><input type="email" placeholder="you@email.com"><svg class="iv__ic ok-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 6"/></svg><svg class="iv__ic bad-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6L6 18M6 6l12 12"/></svg><div class="iv__msg"></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="iv"&gt;&lt;input type="email" placeholder="you@email.com"&gt;&lt;svg class="iv__ic ok-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"&gt;&lt;path d="M5 12l5 5L20 6"/&gt;&lt;/svg&gt;&lt;svg class="iv__ic bad-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"&gt;&lt;path d="M18 6L6 18M6 6l12 12"/&gt;&lt;/svg&gt;&lt;div class="iv__msg"&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Password Strength">
-          <div class="ix-card__stage"><div class="pw"><input type="password" placeholder="Password"><div class="pw__bars"><i></i><i></i><i></i><i></i></div><div class="pw__lbl"></div></div></div>
-          <div class="ix-card__foot"><b>Password Strength</b><span>four bars, live</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Password Strength">
+          <div class="viewer__bar"><span class="viewer__name">Password Strength</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="pw"><input type="password" placeholder="Password"><div class="pw__bars"><i></i><i></i><i></i><i></i></div><div class="pw__lbl"></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="pw"&gt;&lt;input type="password" placeholder="Password"&gt;&lt;div class="pw__bars"&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;/div&gt;&lt;div class="pw__lbl"&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="OTP Input">
-          <div class="ix-card__stage"><div class="otp" style="width:208px"><div class="otp__row" data-otp><input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1"></div></div></div>
-          <div class="ix-card__foot"><b>OTP Input</b><span>auto-advance</span></div>
+        <article class="viewer" data-viewer data-filter data-name="OTP Input">
+          <div class="viewer__bar"><span class="viewer__name">OTP Input</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="otp" style="width:208px"><div class="otp__row" data-otp><input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1"></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="otp" style="width:208px"&gt;&lt;div class="otp__row" data-otp&gt;&lt;input inputmode="numeric" maxlength="1"&gt;&lt;input inputmode="numeric" maxlength="1"&gt;&lt;input inputmode="numeric" maxlength="1"&gt;&lt;input inputmode="numeric" maxlength="1"&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Tag Input">
-          <div class="ix-card__stage"><div class="tagin"><span class="chip">Design<button aria-label="Remove">&times;</button></span><span class="chip">Motion<button aria-label="Remove">&times;</button></span><input placeholder="Add tag…"></div></div>
-          <div class="ix-card__foot"><b>Tag Input</b><span>Enter to add, ⌫ to remove</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Tag Input">
+          <div class="viewer__bar"><span class="viewer__name">Tag Input</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="tagin"><span class="chip">Design<button aria-label="Remove">&times;</button></span><span class="chip">Motion<button aria-label="Remove">&times;</button></span><input placeholder="Add tag…"></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="tagin"&gt;&lt;span class="chip"&gt;Design&lt;button aria-label="Remove"&gt;&amp;times;&lt;/button&gt;&lt;/span&gt;&lt;span class="chip"&gt;Motion&lt;button aria-label="Remove"&gt;&amp;times;&lt;/button&gt;&lt;/span&gt;&lt;input placeholder="Add tag…"&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Expanding Search">
-          <div class="ix-card__stage"><div class="exps"><button aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg></button><input placeholder="Search…"></div></div>
-          <div class="ix-card__foot"><b>Expanding Search</b><span>icon unfolds to a field</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Expanding Search">
+          <div class="viewer__bar"><span class="viewer__name">Expanding Search</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="exps"><button aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg></button><input placeholder="Search…"></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="exps"&gt;&lt;button aria-label="Search"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;circle cx="11" cy="11" r="7"/&gt;&lt;path d="M21 21l-4-4"/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;input placeholder="Search…"&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Spring Switch">
-          <div class="ix-card__stage"><div class="spring"><button class="switch" role="switch" aria-checked="true" aria-label="Toggle"></button></div></div>
-          <div class="ix-card__foot"><b>Spring Switch</b><span>a knob with momentum</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Spring Switch">
+          <div class="viewer__bar"><span class="viewer__name">Spring Switch</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="spring"><button class="switch" role="switch" aria-checked="true" aria-label="Toggle"></button></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="spring"&gt;&lt;button class="switch" role="switch" aria-checked="true" aria-label="Toggle"&gt;&lt;/button&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Number Stepper">
-          <div class="ix-card__stage"><div class="step"><button aria-label="Decrease"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14"/></svg></button><div class="step__v"><b>2</b></div><button aria-label="Increase"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
-          <div class="ix-card__foot"><b>Number Stepper</b><span>the digit rolls</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Number Stepper">
+          <div class="viewer__bar"><span class="viewer__name">Number Stepper</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="step"><button aria-label="Decrease"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14"/></svg></button><div class="step__v"><b>2</b></div><button aria-label="Increase"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="step"&gt;&lt;button aria-label="Decrease"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"&gt;&lt;path d="M5 12h14"/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;div class="step__v"&gt;&lt;b&gt;2&lt;/b&gt;&lt;/div&gt;&lt;button aria-label="Increase"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"&gt;&lt;path d="M12 5v14M5 12h14"/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Shortcut Keys">
-          <div class="ix-card__stage col"><div class="keys"><span class="kbd" data-key="meta">⌘</span><span class="kbd" data-key="k">K</span></div><span style="font-size:12px;color:var(--text-3)">Click the card, then press ⌘ or K</span></div>
-          <div class="ix-card__foot"><b>Shortcut Keys</b><span>keys press when you do</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Shortcut Keys">
+          <div class="viewer__bar"><span class="viewer__name">Shortcut Keys</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="keys"><span class="kbd" data-key="meta">⌘</span><span class="kbd" data-key="k">K</span></div><span style="font-size:12px;color:var(--text-3)">Click the card, then press ⌘ or K</span></div>
+          <div class="viewer__code"><pre><code>&lt;div class="keys"&gt;&lt;span class="kbd" data-key="meta"&gt;⌘&lt;/span&gt;&lt;span class="kbd" data-key="k"&gt;K&lt;/span&gt;&lt;/div&gt;&lt;span style="font-size:12px;color:var(--text-3)"&gt;Click the card, then press ⌘ or K&lt;/span&gt;</code></pre></div>
         </article>
 
       </div>
@@ -197,56 +275,96 @@
     <!-- ========== LOADING & FEEDBACK ========== -->
     <section class="v-sec" id="feedback">
       <div class="v-sec__head"><h2>Loading &amp; feedback</h2><p>Waiting, made legible.</p></div>
-      <div class="ix">
+      <div class="v-grid">
 
-        <article class="ix-card" data-filter data-name="Skeleton Swap">
-          <div class="ix-card__stage col"><div class="sk" id="sk1"><div class="sk__sk"><div class="sk__row"><div class="skeleton" style="width:34px;height:34px;border-radius:50%"></div><div style="flex:1;display:flex;flex-direction:column;gap:7px"><div class="skeleton" style="height:10px;width:70%"></div><div class="skeleton" style="height:10px;width:45%"></div></div></div></div><div class="sk__real"><div class="sk__row"><div class="avatar" style="width:34px;height:34px;font-size:12px">AK</div><div><b style="font-size:13.5px">Alex Kim</b><div style="font-size:12px;color:var(--text-3)">Shipped the redesign</div></div></div></div></div><button class="btn btn--secondary btn--sm" data-ix-skel="sk1">Reload</button></div>
-          <div class="ix-card__foot"><b>Skeleton Swap</b><span>placeholder → content</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Skeleton Swap">
+          <div class="viewer__bar"><span class="viewer__name">Skeleton Swap</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="sk" id="sk1"><div class="sk__sk"><div class="sk__row"><div class="skeleton" style="width:34px;height:34px;border-radius:50%"></div><div style="flex:1;display:flex;flex-direction:column;gap:7px"><div class="skeleton" style="height:10px;width:70%"></div><div class="skeleton" style="height:10px;width:45%"></div></div></div></div><div class="sk__real"><div class="sk__row"><div class="avatar" style="width:34px;height:34px;font-size:12px">AK</div><div><b style="font-size:13.5px">Alex Kim</b><div style="font-size:12px;color:var(--text-3)">Shipped the redesign</div></div></div></div></div><button class="btn btn--secondary btn--sm" data-ix-skel="sk1">Reload</button></div>
+          <div class="viewer__code"><pre><code>&lt;div class="sk" id="sk1"&gt;&lt;div class="sk__sk"&gt;&lt;div class="sk__row"&gt;&lt;div class="skeleton" style="width:34px;height:34px;border-radius:50%"&gt;&lt;/div&gt;&lt;div style="flex:1;display:flex;flex-direction:column;gap:7px"&gt;&lt;div class="skeleton" style="height:10px;width:70%"&gt;&lt;/div&gt;&lt;div class="skeleton" style="height:10px;width:45%"&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="sk__real"&gt;&lt;div class="sk__row"&gt;&lt;div class="avatar" style="width:34px;height:34px;font-size:12px"&gt;AK&lt;/div&gt;&lt;div&gt;&lt;b style="font-size:13.5px"&gt;Alex Kim&lt;/b&gt;&lt;div style="font-size:12px;color:var(--text-3)"&gt;Shipped the redesign&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;button class="btn btn--secondary btn--sm" data-ix-skel="sk1"&gt;Reload&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Progress Bar">
-          <div class="ix-card__stage col"><div class="progress" id="ixp1"><div class="progress__bar" style="width:0%"></div></div><button class="btn btn--secondary btn--sm" data-ix-prog="ixp1">Start</button></div>
-          <div class="ix-card__foot"><b>Progress Bar</b><span>determinate, to the frame</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Progress Bar">
+          <div class="viewer__bar"><span class="viewer__name">Progress Bar</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="progress" id="ixp1"><div class="progress__bar" style="width:0%"></div></div><button class="btn btn--secondary btn--sm" data-ix-prog="ixp1">Start</button></div>
+          <div class="viewer__code"><pre><code>&lt;div class="progress" id="ixp1"&gt;&lt;div class="progress__bar" style="width:0%"&gt;&lt;/div&gt;&lt;/div&gt;&lt;button class="btn btn--secondary btn--sm" data-ix-prog="ixp1"&gt;Start&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Load More">
-          <div class="ix-card__stage col"><div class="loadmore" id="lm1"><div class="row"><span class="av"></span> Item 1</div><div class="row"><span class="av"></span> Item 2</div><button class="btn btn--secondary btn--sm" data-ix-more="lm1">Load more</button></div></div>
-          <div class="ix-card__foot"><b>Load More</b><span>rows stagger in</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Load More">
+          <div class="viewer__bar"><span class="viewer__name">Load More</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="loadmore" id="lm1"><div class="row"><span class="av"></span> Item 1</div><div class="row"><span class="av"></span> Item 2</div><button class="btn btn--secondary btn--sm" data-ix-more="lm1">Load more</button></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="loadmore" id="lm1"&gt;&lt;div class="row"&gt;&lt;span class="av"&gt;&lt;/span&gt; Item 1&lt;/div&gt;&lt;div class="row"&gt;&lt;span class="av"&gt;&lt;/span&gt; Item 2&lt;/div&gt;&lt;button class="btn btn--secondary btn--sm" data-ix-more="lm1"&gt;Load more&lt;/button&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Streaming Text">
-          <div class="ix-card__stage col"><div class="stream" id="st1" data-text="Software feels cheap in the half-second after a click. Aura fixes that half-second."></div><button class="btn btn--secondary btn--sm" data-ix-stream="st1">Stream</button></div>
-          <div class="ix-card__foot"><b>Streaming Text</b><span>word by word, with a caret</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Streaming Text">
+          <div class="viewer__bar"><span class="viewer__name">Streaming Text</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="stream" id="st1" data-text="Software feels cheap in the half-second after a click. Aura fixes that half-second."></div><button class="btn btn--secondary btn--sm" data-ix-stream="st1">Stream</button></div>
+          <div class="viewer__code"><pre><code>&lt;div class="stream" id="st1" data-text="Software feels cheap in the half-second after a click. Aura fixes that half-second."&gt;&lt;/div&gt;&lt;button class="btn btn--secondary btn--sm" data-ix-stream="st1"&gt;Stream&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Task Steps">
-          <div class="ix-card__stage col"><div class="tasks" id="tk1"><div class="t"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg></span>Clone repository</div><div class="t"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg></span>Install packages</div><div class="t"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg></span>Build &amp; deploy</div></div><button class="btn btn--secondary btn--sm" data-ix-tasks="tk1">Run</button></div>
-          <div class="ix-card__foot"><b>Task Steps</b><span>one checks after another</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Task Steps">
+          <div class="viewer__bar"><span class="viewer__name">Task Steps</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="tasks" id="tk1"><div class="t"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg></span>Clone repository</div><div class="t"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg></span>Install packages</div><div class="t"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg></span>Build &amp; deploy</div></div><button class="btn btn--secondary btn--sm" data-ix-tasks="tk1">Run</button></div>
+          <div class="viewer__code"><pre><code>&lt;div class="tasks" id="tk1"&gt;&lt;div class="t"&gt;&lt;span class="ic"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"&gt;&lt;path d="M5 12l5 5L20 6"/&gt;&lt;/svg&gt;&lt;/span&gt;Clone repository&lt;/div&gt;&lt;div class="t"&gt;&lt;span class="ic"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"&gt;&lt;path d="M5 12l5 5L20 6"/&gt;&lt;/svg&gt;&lt;/span&gt;Install packages&lt;/div&gt;&lt;div class="t"&gt;&lt;span class="ic"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"&gt;&lt;path d="M5 12l5 5L20 6"/&gt;&lt;/svg&gt;&lt;/span&gt;Build &amp;amp; deploy&lt;/div&gt;&lt;/div&gt;&lt;button class="btn btn--secondary btn--sm" data-ix-tasks="tk1"&gt;Run&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Live Activity">
-          <div class="ix-card__stage col"><div class="island" id="isl1"><span class="dotp"></span><span class="ttl">Downloading…</span><span class="end">42%</span></div><button class="btn btn--secondary btn--sm" data-ix-island="isl1">Advance</button></div>
-          <div class="ix-card__foot"><b>Live Activity</b><span>a glanceable status pill</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Live Activity">
+          <div class="viewer__bar"><span class="viewer__name">Live Activity</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="island" id="isl1"><span class="dotp"></span><span class="ttl">Downloading…</span><span class="end">42%</span></div><button class="btn btn--secondary btn--sm" data-ix-island="isl1">Advance</button></div>
+          <div class="viewer__code"><pre><code>&lt;div class="island" id="isl1"&gt;&lt;span class="dotp"&gt;&lt;/span&gt;&lt;span class="ttl"&gt;Downloading…&lt;/span&gt;&lt;span class="end"&gt;42%&lt;/span&gt;&lt;/div&gt;&lt;button class="btn btn--secondary btn--sm" data-ix-island="isl1"&gt;Advance&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Collapsible Banner">
-          <div class="ix-card__stage col"><div class="banner" id="bn1"><div class="banner__in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:17px;flex-shrink:0"><circle cx="12" cy="12" r="10"/><path d="M12 16v-5M12 8h.01"/></svg><div><b style="font-size:12.5px">Trial ending</b><div style="color:var(--text-2)">3 days left on your plan.</div></div><button data-ix-banner aria-label="Dismiss" style="margin-left:auto;color:var(--text-3)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div></div><button class="btn btn--ghost btn--sm" data-ix-banner-reset="bn1">Restore</button></div>
-          <div class="ix-card__foot"><b>Collapsible Banner</b><span>dismiss, cleanly</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Collapsible Banner">
+          <div class="viewer__bar"><span class="viewer__name">Collapsible Banner</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="banner" id="bn1"><div class="banner__in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:17px;flex-shrink:0"><circle cx="12" cy="12" r="10"/><path d="M12 16v-5M12 8h.01"/></svg><div><b style="font-size:12.5px">Trial ending</b><div style="color:var(--text-2)">3 days left on your plan.</div></div><button data-ix-banner aria-label="Dismiss" style="margin-left:auto;color:var(--text-3)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div></div><button class="btn btn--ghost btn--sm" data-ix-banner-reset="bn1">Restore</button></div>
+          <div class="viewer__code"><pre><code>&lt;div class="banner" id="bn1"&gt;&lt;div class="banner__in"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:17px;flex-shrink:0"&gt;&lt;circle cx="12" cy="12" r="10"/&gt;&lt;path d="M12 16v-5M12 8h.01"/&gt;&lt;/svg&gt;&lt;div&gt;&lt;b style="font-size:12.5px"&gt;Trial ending&lt;/b&gt;&lt;div style="color:var(--text-2)"&gt;3 days left on your plan.&lt;/div&gt;&lt;/div&gt;&lt;button data-ix-banner aria-label="Dismiss" style="margin-left:auto;color:var(--text-3)"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"&gt;&lt;path d="M18 6L6 18M6 6l12 12"/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;button class="btn btn--ghost btn--sm" data-ix-banner-reset="bn1"&gt;Restore&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Presence Avatars">
-          <div class="ix-card__stage col"><div class="presence" id="pr1"><div class="av">AK<span class="pdot"></span></div><div class="av">MR<span class="pdot"></span></div><div class="av">TL<span class="pdot"></span></div></div><button class="btn btn--secondary btn--sm" data-ix-join="pr1">Toggle member</button></div>
-          <div class="ix-card__foot"><b>Presence Avatars</b><span>who's here, live</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Presence Avatars">
+          <div class="viewer__bar"><span class="viewer__name">Presence Avatars</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="presence" id="pr1"><div class="av">AK<span class="pdot"></span></div><div class="av">MR<span class="pdot"></span></div><div class="av">TL<span class="pdot"></span></div></div><button class="btn btn--secondary btn--sm" data-ix-join="pr1">Toggle member</button></div>
+          <div class="viewer__code"><pre><code>&lt;div class="presence" id="pr1"&gt;&lt;div class="av"&gt;AK&lt;span class="pdot"&gt;&lt;/span&gt;&lt;/div&gt;&lt;div class="av"&gt;MR&lt;span class="pdot"&gt;&lt;/span&gt;&lt;/div&gt;&lt;div class="av"&gt;TL&lt;span class="pdot"&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;button class="btn btn--secondary btn--sm" data-ix-join="pr1"&gt;Toggle member&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Typing Indicator">
-          <div class="ix-card__stage" data-ix-typing style="cursor:pointer"><div class="typing"><i></i><i></i><i></i></div><div class="ix-msg" style="font-size:13.5px;background:var(--soft);padding:10px 14px;border-radius:var(--r)">Hey — just shipped it.</div></div>
-          <div class="ix-card__foot"><b>Typing Indicator</b><span>click: dots → message</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Typing Indicator">
+          <div class="viewer__bar"><span class="viewer__name">Typing Indicator</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage" data-ix-typing style="cursor:pointer"><div class="typing"><i></i><i></i><i></i></div><div class="ix-msg" style="font-size:13.5px;background:var(--soft);padding:10px 14px;border-radius:var(--r)">Hey — just shipped it.</div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="typing"&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;/div&gt;&lt;div class="ix-msg" style="font-size:13.5px;background:var(--soft);padding:10px 14px;border-radius:var(--r)"&gt;Hey — just shipped it.&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="New Items Pill">
-          <div class="ix-card__stage col"><span class="newpill" id="np1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>3 new posts</span><button class="btn btn--secondary btn--sm" data-ix-newpill="np1">Simulate</button></div>
-          <div class="ix-card__foot"><b>New Items Pill</b><span>slides in from the top</span></div>
+        <article class="viewer" data-viewer data-filter data-name="New Items Pill">
+          <div class="viewer__bar"><span class="viewer__name">New Items Pill</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><span class="newpill" id="np1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>3 new posts</span><button class="btn btn--secondary btn--sm" data-ix-newpill="np1">Simulate</button></div>
+          <div class="viewer__code"><pre><code>&lt;span class="newpill" id="np1"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M12 19V5M5 12l7-7 7 7"/&gt;&lt;/svg&gt;3 new posts&lt;/span&gt;&lt;button class="btn btn--secondary btn--sm" data-ix-newpill="np1"&gt;Simulate&lt;/button&gt;</code></pre></div>
         </article>
 
       </div>
@@ -255,41 +373,69 @@
     <!-- ========== OVERLAYS ========== -->
     <section class="v-sec" id="overlays">
       <div class="v-sec__head"><h2>Overlays</h2><p>Enter and leave without a jolt.</p></div>
-      <div class="ix">
+      <div class="v-grid">
 
-        <article class="ix-card" data-filter data-name="Modal">
-          <div class="ix-card__stage"><button class="btn btn--primary" data-modal-open="ixModal">Open modal</button></div>
-          <div class="ix-card__foot"><b>Modal</b><span>scrim · Escape</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Modal">
+          <div class="viewer__bar"><span class="viewer__name">Modal</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><button class="btn btn--primary" data-modal-open="ixModal">Open modal</button></div>
+          <div class="viewer__code"><pre><code>&lt;button class="btn btn--primary" data-modal-open="ixModal"&gt;Open modal&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Popover">
-          <div class="ix-card__stage"><div class="pop"><button class="btn btn--secondary" data-pop>Shortcuts <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"><path d="M6 9l6 6 6-6"/></svg></button><div class="pop__p"><h5>Keyboard</h5><p>⌘K opens search · ⌘/ toggles help · Esc closes anything.</p></div></div></div>
-          <div class="ix-card__foot"><b>Popover</b><span>springs from the trigger</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Popover">
+          <div class="viewer__bar"><span class="viewer__name">Popover</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="pop"><button class="btn btn--secondary" data-pop>Shortcuts <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"><path d="M6 9l6 6 6-6"/></svg></button><div class="pop__p"><h5>Keyboard</h5><p>⌘K opens search · ⌘/ toggles help · Esc closes anything.</p></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="pop"&gt;&lt;button class="btn btn--secondary" data-pop&gt;Shortcuts &lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;div class="pop__p"&gt;&lt;h5&gt;Keyboard&lt;/h5&gt;&lt;p&gt;⌘K opens search · ⌘/ toggles help · Esc closes anything.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Tooltip Group">
-          <div class="ix-card__stage"><div style="display:flex;gap:8px"><span class="tip"><button class="btn btn--secondary btn--icon" style="font-weight:700">B</button><span class="tip__bubble">Bold</span></span><span class="tip"><button class="btn btn--secondary btn--icon" style="font-style:italic">I</button><span class="tip__bubble">Italic</span></span><span class="tip"><button class="btn btn--secondary btn--icon" style="text-decoration:underline">U</button><span class="tip__bubble">Underline</span></span></div></div>
-          <div class="ix-card__foot"><b>Tooltip Group</b><span>a little patience, then none</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Tooltip Group">
+          <div class="viewer__bar"><span class="viewer__name">Tooltip Group</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div style="display:flex;gap:8px"><span class="tip"><button class="btn btn--secondary btn--icon" style="font-weight:700">B</button><span class="tip__bubble">Bold</span></span><span class="tip"><button class="btn btn--secondary btn--icon" style="font-style:italic">I</button><span class="tip__bubble">Italic</span></span><span class="tip"><button class="btn btn--secondary btn--icon" style="text-decoration:underline">U</button><span class="tip__bubble">Underline</span></span></div></div>
+          <div class="viewer__code"><pre><code>&lt;div style="display:flex;gap:8px"&gt;&lt;span class="tip"&gt;&lt;button class="btn btn--secondary btn--icon" style="font-weight:700"&gt;B&lt;/button&gt;&lt;span class="tip__bubble"&gt;Bold&lt;/span&gt;&lt;/span&gt;&lt;span class="tip"&gt;&lt;button class="btn btn--secondary btn--icon" style="font-style:italic"&gt;I&lt;/button&gt;&lt;span class="tip__bubble"&gt;Italic&lt;/span&gt;&lt;/span&gt;&lt;span class="tip"&gt;&lt;button class="btn btn--secondary btn--icon" style="text-decoration:underline"&gt;U&lt;/button&gt;&lt;span class="tip__bubble"&gt;Underline&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Command Palette">
-          <div class="ix-card__stage"><div class="cmdk"><div class="cmdk__in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><input placeholder="Type a command…"></div><div class="cmdk__list"><a class="cur"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>New file</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Duplicate</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Rename</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Delete</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8M4.6 9a1.6 1.6 0 0 0-.3-1.8"/></svg>Settings</a></div></div></div>
-          <div class="ix-card__foot"><b>Command Palette</b><span>type, ↑↓, Enter</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Command Palette">
+          <div class="viewer__bar"><span class="viewer__name">Command Palette</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="cmdk"><div class="cmdk__in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><input placeholder="Type a command…"></div><div class="cmdk__list"><a class="cur"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>New file</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Duplicate</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Rename</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Delete</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8M4.6 9a1.6 1.6 0 0 0-.3-1.8"/></svg>Settings</a></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="cmdk"&gt;&lt;div class="cmdk__in"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;circle cx="11" cy="11" r="7"/&gt;&lt;path d="M21 21l-4-4"/&gt;&lt;/svg&gt;&lt;input placeholder="Type a command…"&gt;&lt;/div&gt;&lt;div class="cmdk__list"&gt;&lt;a class="cur"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M12 5v14M5 12h14"/&gt;&lt;/svg&gt;New file&lt;/a&gt;&lt;a&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;rect x="9" y="9" width="13" height="13" rx="2"/&gt;&lt;path d="M5 15V5a2 2 0 0 1 2-2h10"/&gt;&lt;/svg&gt;Duplicate&lt;/a&gt;&lt;a&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/&gt;&lt;/svg&gt;Rename&lt;/a&gt;&lt;a&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/&gt;&lt;/svg&gt;Delete&lt;/a&gt;&lt;a&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;circle cx="12" cy="12" r="3"/&gt;&lt;path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8M4.6 9a1.6 1.6 0 0 0-.3-1.8"/&gt;&lt;/svg&gt;Settings&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Drawer">
-          <div class="ix-card__stage"><button class="btn btn--secondary" data-ix-drawer>Open drawer</button><div class="drawer-scrim"></div><div class="drawer"><h4>Settings</h4><p>A panel that slides from the edge, over a dimmed page.</p><button class="btn btn--secondary btn--sm" data-drawer-close style="margin-top:14px">Close</button></div></div>
-          <div class="ix-card__foot"><b>Drawer</b><span>slides from the edge</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Drawer">
+          <div class="viewer__bar"><span class="viewer__name">Drawer</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage clip"><button class="btn btn--secondary" data-ix-drawer>Open drawer</button><div class="drawer-scrim"></div><div class="drawer"><h4>Settings</h4><p>A panel that slides from the edge, over a dimmed page.</p><button class="btn btn--secondary btn--sm" data-drawer-close style="margin-top:14px">Close</button></div></div>
+          <div class="viewer__code"><pre><code>&lt;button class="btn btn--secondary" data-ix-drawer&gt;Open drawer&lt;/button&gt;&lt;div class="drawer-scrim"&gt;&lt;/div&gt;&lt;div class="drawer"&gt;&lt;h4&gt;Settings&lt;/h4&gt;&lt;p&gt;A panel that slides from the edge, over a dimmed page.&lt;/p&gt;&lt;button class="btn btn--secondary btn--sm" data-drawer-close style="margin-top:14px"&gt;Close&lt;/button&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Context Menu">
-          <div class="ix-card__stage"><div class="ctx__hint" data-ix-ctx>Right-click here</div><div class="ctx"><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Edit</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Delete</a></div></div>
-          <div class="ix-card__foot"><b>Context Menu</b><span>opens at the cursor</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Context Menu">
+          <div class="viewer__bar"><span class="viewer__name">Context Menu</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage clip"><div class="ctx__hint" data-ix-ctx>Right-click here</div><div class="ctx"><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Edit</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Delete</a></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="ctx__hint" data-ix-ctx&gt;Right-click here&lt;/div&gt;&lt;div class="ctx"&gt;&lt;a&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/&gt;&lt;/svg&gt;Edit&lt;/a&gt;&lt;a&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;rect x="9" y="9" width="13" height="13" rx="2"/&gt;&lt;path d="M5 15V5a2 2 0 0 1 2-2h10"/&gt;&lt;/svg&gt;Copy&lt;/a&gt;&lt;a&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/&gt;&lt;/svg&gt;Delete&lt;/a&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Dropdown">
-          <div class="ix-card__stage"><div class="menu" data-menu><button class="btn btn--secondary" data-menu-trigger>Options <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"><path d="M6 9l6 6 6-6"/></svg></button><div class="menu__panel"><a href="#overlays"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Edit</a><a href="#overlays"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Duplicate</a><div class="menu__sep"></div><a href="#overlays"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Delete</a></div></div></div>
-          <div class="ix-card__foot"><b>Dropdown</b><span>click-away · Esc</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Dropdown">
+          <div class="viewer__bar"><span class="viewer__name">Dropdown</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="menu" data-menu><button class="btn btn--secondary" data-menu-trigger>Options <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"><path d="M6 9l6 6 6-6"/></svg></button><div class="menu__panel"><a href="#overlays"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Edit</a><a href="#overlays"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Duplicate</a><div class="menu__sep"></div><a href="#overlays"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Delete</a></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="menu" data-menu&gt;&lt;button class="btn btn--secondary" data-menu-trigger&gt;Options &lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;div class="menu__panel"&gt;&lt;a href="#overlays"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/&gt;&lt;/svg&gt;Edit&lt;/a&gt;&lt;a href="#overlays"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;rect x="9" y="9" width="13" height="13" rx="2"/&gt;&lt;path d="M5 15V5a2 2 0 0 1 2-2h10"/&gt;&lt;/svg&gt;Duplicate&lt;/a&gt;&lt;div class="menu__sep"&gt;&lt;/div&gt;&lt;a href="#overlays"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/&gt;&lt;/svg&gt;Delete&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
       </div>
@@ -298,36 +444,60 @@
     <!-- ========== NAVIGATION ========== -->
     <section class="v-sec" id="navigation">
       <div class="v-sec__head"><h2>Navigation</h2><p>The selection travels. Nothing jumps.</p></div>
-      <div class="ix">
+      <div class="v-grid">
 
-        <article class="ix-card" data-filter data-name="Tabs">
-          <div class="ix-card__stage"><div class="tabs" data-tabs><div class="tabs__list"><button aria-selected="true">Day</button><button>Week</button><button>Month</button><span class="tabs__ink"></span></div><div class="tabs__panel">Today at a glance.</div><div class="tabs__panel" hidden>This week’s totals.</div><div class="tabs__panel" hidden>The month in full.</div></div></div>
-          <div class="ix-card__foot"><b>Tabs</b><span>the ink slides</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Tabs">
+          <div class="viewer__bar"><span class="viewer__name">Tabs</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="tabs" data-tabs><div class="tabs__list"><button aria-selected="true">Day</button><button>Week</button><button>Month</button><span class="tabs__ink"></span></div><div class="tabs__panel">Today at a glance.</div><div class="tabs__panel" hidden>This week’s totals.</div><div class="tabs__panel" hidden>The month in full.</div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="tabs" data-tabs&gt;&lt;div class="tabs__list"&gt;&lt;button aria-selected="true"&gt;Day&lt;/button&gt;&lt;button&gt;Week&lt;/button&gt;&lt;button&gt;Month&lt;/button&gt;&lt;span class="tabs__ink"&gt;&lt;/span&gt;&lt;/div&gt;&lt;div class="tabs__panel"&gt;Today at a glance.&lt;/div&gt;&lt;div class="tabs__panel" hidden&gt;This week’s totals.&lt;/div&gt;&lt;div class="tabs__panel" hidden&gt;The month in full.&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Segmented Control">
-          <div class="ix-card__stage"><div class="seg" data-seg><span class="seg__pill"></span><button aria-selected="true">Day</button><button>Week</button><button>Month</button><button>Quarter</button></div></div>
-          <div class="ix-card__foot"><b>Segmented Control</b><span>the pill follows</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Segmented Control">
+          <div class="viewer__bar"><span class="viewer__name">Segmented Control</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="seg" data-seg><span class="seg__pill"></span><button aria-selected="true">Day</button><button>Week</button><button>Month</button><button>Quarter</button></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="seg" data-seg&gt;&lt;span class="seg__pill"&gt;&lt;/span&gt;&lt;button aria-selected="true"&gt;Day&lt;/button&gt;&lt;button&gt;Week&lt;/button&gt;&lt;button&gt;Month&lt;/button&gt;&lt;button&gt;Quarter&lt;/button&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Accordion">
-          <div class="ix-card__stage"><div class="acc" data-acc style="width:100%;max-width:260px"><div class="acc__item open"><button class="acc__q">What is Aura?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button><div class="acc__a"><div class="in">A black &amp; white component system.</div></div></div><div class="acc__item"><button class="acc__q">Is it free?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button><div class="acc__a"><div class="in">Yes — MIT, forever.</div></div></div></div></div>
-          <div class="ix-card__foot"><b>Accordion</b><span>height eases open</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Accordion">
+          <div class="viewer__bar"><span class="viewer__name">Accordion</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="acc" data-acc style="width:100%;max-width:260px"><div class="acc__item open"><button class="acc__q">What is Aura?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button><div class="acc__a"><div class="in">A black &amp; white component system.</div></div></div><div class="acc__item"><button class="acc__q">Is it free?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button><div class="acc__a"><div class="in">Yes — MIT, forever.</div></div></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="acc" data-acc style="width:100%;max-width:260px"&gt;&lt;div class="acc__item open"&gt;&lt;button class="acc__q"&gt;What is Aura?&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;div class="acc__a"&gt;&lt;div class="in"&gt;A black &amp;amp; white component system.&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="acc__item"&gt;&lt;button class="acc__q"&gt;Is it free?&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;div class="acc__a"&gt;&lt;div class="in"&gt;Yes — MIT, forever.&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Wizard Steps">
-          <div class="ix-card__stage"><div class="wiz"><div class="wiz__bar"><span class="s">1</span><span class="ln"></span><span class="s">2</span><span class="ln"></span><span class="s">3</span></div><div class="wiz__body"></div><div class="wiz__nav"><button class="btn btn--secondary btn--sm" data-wiz-back>Back</button><button class="btn btn--primary btn--sm" data-wiz-next>Next</button></div></div></div>
-          <div class="ix-card__foot"><b>Wizard Steps</b><span>progress that fills</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Wizard Steps">
+          <div class="viewer__bar"><span class="viewer__name">Wizard Steps</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="wiz"><div class="wiz__bar"><span class="s">1</span><span class="ln"></span><span class="s">2</span><span class="ln"></span><span class="s">3</span></div><div class="wiz__body"></div><div class="wiz__nav"><button class="btn btn--secondary btn--sm" data-wiz-back>Back</button><button class="btn btn--primary btn--sm" data-wiz-next>Next</button></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="wiz"&gt;&lt;div class="wiz__bar"&gt;&lt;span class="s"&gt;1&lt;/span&gt;&lt;span class="ln"&gt;&lt;/span&gt;&lt;span class="s"&gt;2&lt;/span&gt;&lt;span class="ln"&gt;&lt;/span&gt;&lt;span class="s"&gt;3&lt;/span&gt;&lt;/div&gt;&lt;div class="wiz__body"&gt;&lt;/div&gt;&lt;div class="wiz__nav"&gt;&lt;button class="btn btn--secondary btn--sm" data-wiz-back&gt;Back&lt;/button&gt;&lt;button class="btn btn--primary btn--sm" data-wiz-next&gt;Next&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Pagination">
-          <div class="ix-card__stage"><div class="pager" data-pager><button disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button><button data-page aria-current="true">1</button><button data-page>2</button><button data-page>3</button><button aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button></div></div>
-          <div class="ix-card__foot"><b>Pagination</b><span>current page highlighted</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Pagination">
+          <div class="viewer__bar"><span class="viewer__name">Pagination</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="pager" data-pager><button disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button><button data-page aria-current="true">1</button><button data-page>2</button><button data-page>3</button><button aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="pager" data-pager&gt;&lt;button disabled aria-label="Previous"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M15 18l-6-6 6-6"/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;button data-page aria-current="true"&gt;1&lt;/button&gt;&lt;button data-page&gt;2&lt;/button&gt;&lt;button data-page&gt;3&lt;/button&gt;&lt;button aria-label="Next"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M9 18l6-6-6-6"/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Tree View">
-          <div class="ix-card__stage start"><div class="tree"><ul><li class="br open"><div class="row"><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>src</div><ul><li class="br"><div class="row"><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>components</div><ul><li class="leaf"><div class="row"><svg class="chev" viewBox="0 0 24 24"></svg>button.tsx</div></li><li class="leaf"><div class="row"><svg class="chev" viewBox="0 0 24 24"></svg>modal.tsx</div></li></ul></li><li class="leaf"><div class="row"><svg class="chev" viewBox="0 0 24 24"></svg>index.ts</div></li></ul></li></ul></div></div>
-          <div class="ix-card__foot"><b>Tree View</b><span>branches ease open</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Tree View">
+          <div class="viewer__bar"><span class="viewer__name">Tree View</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage start"><div class="tree"><ul><li class="br open"><div class="row"><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>src</div><ul><li class="br"><div class="row"><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>components</div><ul><li class="leaf"><div class="row"><svg class="chev" viewBox="0 0 24 24"></svg>button.tsx</div></li><li class="leaf"><div class="row"><svg class="chev" viewBox="0 0 24 24"></svg>modal.tsx</div></li></ul></li><li class="leaf"><div class="row"><svg class="chev" viewBox="0 0 24 24"></svg>index.ts</div></li></ul></li></ul></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="tree"&gt;&lt;ul&gt;&lt;li class="br open"&gt;&lt;div class="row"&gt;&lt;svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M9 18l6-6-6-6"/&gt;&lt;/svg&gt;src&lt;/div&gt;&lt;ul&gt;&lt;li class="br"&gt;&lt;div class="row"&gt;&lt;svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M9 18l6-6-6-6"/&gt;&lt;/svg&gt;components&lt;/div&gt;&lt;ul&gt;&lt;li class="leaf"&gt;&lt;div class="row"&gt;&lt;svg class="chev" viewBox="0 0 24 24"&gt;&lt;/svg&gt;button.tsx&lt;/div&gt;&lt;/li&gt;&lt;li class="leaf"&gt;&lt;div class="row"&gt;&lt;svg class="chev" viewBox="0 0 24 24"&gt;&lt;/svg&gt;modal.tsx&lt;/div&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li class="leaf"&gt;&lt;div class="row"&gt;&lt;svg class="chev" viewBox="0 0 24 24"&gt;&lt;/svg&gt;index.ts&lt;/div&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
       </div>
@@ -336,31 +506,51 @@
     <!-- ========== SCROLL ========== -->
     <section class="v-sec" id="scroll">
       <div class="v-sec__head"><h2>Scroll</h2><p>Behaviour tied to the scroll position.</p></div>
-      <div class="ix">
+      <div class="v-grid">
 
-        <article class="ix-card" data-filter data-name="Sticky Header">
-          <div class="ix-card__stage" style="padding:0;align-items:stretch"><div class="scrollbox" data-ix-sticky style="width:100%;margin:14px"><div class="sticky-h">Activity</div><p>Scroll this panel. The header condenses once you move past the top, then holds its smaller size.</p><p>Soft, not loud. Rounded corners, gentle shadows, generous whitespace do the work.</p><p>Type and space rank things. Weight and whitespace create hierarchy.</p><p>Accessible by default — roles, aria state, focus rings, keyboard paths.</p></div></div>
-          <div class="ix-card__foot"><b>Sticky Header</b><span>condenses on scroll</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Sticky Header">
+          <div class="viewer__bar"><span class="viewer__name">Sticky Header</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage" style="padding:0;align-items:stretch"><div class="scrollbox" data-ix-sticky style="width:100%;margin:14px"><div class="sticky-h">Activity</div><p>Scroll this panel. The header condenses once you move past the top, then holds its smaller size.</p><p>Soft, not loud. Rounded corners, gentle shadows, generous whitespace do the work.</p><p>Type and space rank things. Weight and whitespace create hierarchy.</p><p>Accessible by default — roles, aria state, focus rings, keyboard paths.</p></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="scrollbox" data-ix-sticky style="width:100%;margin:14px"&gt;&lt;div class="sticky-h"&gt;Activity&lt;/div&gt;&lt;p&gt;Scroll this panel. The header condenses once you move past the top, then holds its smaller size.&lt;/p&gt;&lt;p&gt;Soft, not loud. Rounded corners, gentle shadows, generous whitespace do the work.&lt;/p&gt;&lt;p&gt;Type and space rank things. Weight and whitespace create hierarchy.&lt;/p&gt;&lt;p&gt;Accessible by default — roles, aria state, focus rings, keyboard paths.&lt;/p&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Reading Progress">
-          <div class="ix-card__stage" style="padding:0;align-items:stretch"><div class="scrollbox" data-ix-read style="width:100%;margin:14px"><div class="read-bar"></div><p>A thin bar at the top tracks how far you've read through this panel.</p><p>Small things. Finished. The behaviour is argued out to the frame.</p><p>The fade a beat too slow. The spinner outliving the request. The row that jumps as it loads.</p><p>Here, none of that. Keep scrolling to fill the bar.</p></div></div>
-          <div class="ix-card__foot"><b>Reading Progress</b><span>a bar tracks the scroll</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Reading Progress">
+          <div class="viewer__bar"><span class="viewer__name">Reading Progress</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage" style="padding:0;align-items:stretch"><div class="scrollbox" data-ix-read style="width:100%;margin:14px"><div class="read-bar"></div><p>A thin bar at the top tracks how far you've read through this panel.</p><p>Small things. Finished. The behaviour is argued out to the frame.</p><p>The fade a beat too slow. The spinner outliving the request. The row that jumps as it loads.</p><p>Here, none of that. Keep scrolling to fill the bar.</p></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="scrollbox" data-ix-read style="width:100%;margin:14px"&gt;&lt;div class="read-bar"&gt;&lt;/div&gt;&lt;p&gt;A thin bar at the top tracks how far you've read through this panel.&lt;/p&gt;&lt;p&gt;Small things. Finished. The behaviour is argued out to the frame.&lt;/p&gt;&lt;p&gt;The fade a beat too slow. The spinner outliving the request. The row that jumps as it loads.&lt;/p&gt;&lt;p&gt;Here, none of that. Keep scrolling to fill the bar.&lt;/p&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Scroll Spy">
-          <div class="ix-card__stage" style="padding:0;align-items:stretch"><div class="scrollbox spy" data-ix-spy style="width:100%;margin:14px;padding:12px"><div class="spy__dots"><a class="active"></a><a></a><a></a></div><div style="flex:1"><div data-spy-sec><b style="font-size:13px">Overview</b><p style="padding:6px 0">The dots on the left track the section in view.</p></div><div data-spy-sec style="margin-top:40px"><b style="font-size:13px">Details</b><p style="padding:6px 0">Scroll and watch the active dot move.</p></div><div data-spy-sec style="margin-top:40px"><b style="font-size:13px">Summary</b><p style="padding:6px 0">Click a dot to jump to its section.</p></div></div></div></div>
-          <div class="ix-card__foot"><b>Scroll Spy</b><span>dots mark the section</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Scroll Spy">
+          <div class="viewer__bar"><span class="viewer__name">Scroll Spy</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage" style="padding:0;align-items:stretch"><div class="scrollbox spy" data-ix-spy style="width:100%;margin:14px;padding:12px"><div class="spy__dots"><a class="active"></a><a></a><a></a></div><div style="flex:1"><div data-spy-sec><b style="font-size:13px">Overview</b><p style="padding:6px 0">The dots on the left track the section in view.</p></div><div data-spy-sec style="margin-top:40px"><b style="font-size:13px">Details</b><p style="padding:6px 0">Scroll and watch the active dot move.</p></div><div data-spy-sec style="margin-top:40px"><b style="font-size:13px">Summary</b><p style="padding:6px 0">Click a dot to jump to its section.</p></div></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="scrollbox spy" data-ix-spy style="width:100%;margin:14px;padding:12px"&gt;&lt;div class="spy__dots"&gt;&lt;a class="active"&gt;&lt;/a&gt;&lt;a&gt;&lt;/a&gt;&lt;a&gt;&lt;/a&gt;&lt;/div&gt;&lt;div style="flex:1"&gt;&lt;div data-spy-sec&gt;&lt;b style="font-size:13px"&gt;Overview&lt;/b&gt;&lt;p style="padding:6px 0"&gt;The dots on the left track the section in view.&lt;/p&gt;&lt;/div&gt;&lt;div data-spy-sec style="margin-top:40px"&gt;&lt;b style="font-size:13px"&gt;Details&lt;/b&gt;&lt;p style="padding:6px 0"&gt;Scroll and watch the active dot move.&lt;/p&gt;&lt;/div&gt;&lt;div data-spy-sec style="margin-top:40px"&gt;&lt;b style="font-size:13px"&gt;Summary&lt;/b&gt;&lt;p style="padding:6px 0"&gt;Click a dot to jump to its section.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Snap Carousel">
-          <div class="ix-card__stage col" style="padding:16px"><div class="carousel" style="width:100%"><div class="carousel__track"><div class="slide" style="background:linear-gradient(135deg,#111,#444)">01</div><div class="slide" style="background:linear-gradient(135deg,#444,#888)">02</div><div class="slide" style="background:linear-gradient(135deg,#888,#ccc);color:#111">03</div></div><div class="carousel__dots"><i class="on"></i><i></i><i></i></div></div></div>
-          <div class="ix-card__foot"><b>Snap Carousel</b><span>slides snap into place</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Snap Carousel">
+          <div class="viewer__bar"><span class="viewer__name">Snap Carousel</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col" style="padding:16px"><div class="carousel" style="width:100%"><div class="carousel__track"><div class="slide" style="background:linear-gradient(135deg,#111,#444)">01</div><div class="slide" style="background:linear-gradient(135deg,#444,#888)">02</div><div class="slide" style="background:linear-gradient(135deg,#888,#ccc);color:#111">03</div></div><div class="carousel__dots"><i class="on"></i><i></i><i></i></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="carousel" style="width:100%"&gt;&lt;div class="carousel__track"&gt;&lt;div class="slide" style="background:linear-gradient(135deg,#111,#444)"&gt;01&lt;/div&gt;&lt;div class="slide" style="background:linear-gradient(135deg,#444,#888)"&gt;02&lt;/div&gt;&lt;div class="slide" style="background:linear-gradient(135deg,#888,#ccc);color:#111"&gt;03&lt;/div&gt;&lt;/div&gt;&lt;div class="carousel__dots"&gt;&lt;i class="on"&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Hide on Scroll">
-          <div class="ix-card__stage" style="padding:0;align-items:stretch"><div class="scrollbox" data-ix-hos style="width:100%;margin:14px"><div class="hos-bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Inbox</div><p>Scroll down and the bar tucks away to give you room; scroll up and it returns.</p><p>The behaviour is finished; the style is yours.</p><p>React, Tailwind, Motion — here, plain CSS and JS.</p><p>Keep going to see it hide and show.</p></div></div>
-          <div class="ix-card__foot"><b>Hide on Scroll</b><span>out of the way going down</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Hide on Scroll">
+          <div class="viewer__bar"><span class="viewer__name">Hide on Scroll</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage" style="padding:0;align-items:stretch"><div class="scrollbox" data-ix-hos style="width:100%;margin:14px"><div class="hos-bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Inbox</div><p>Scroll down and the bar tucks away to give you room; scroll up and it returns.</p><p>The behaviour is finished; the style is yours.</p><p>React, Tailwind, Motion — here, plain CSS and JS.</p><p>Keep going to see it hide and show.</p></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="scrollbox" data-ix-hos style="width:100%;margin:14px"&gt;&lt;div class="hos-bar"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"&gt;&lt;rect x="3" y="5" width="18" height="14" rx="2"/&gt;&lt;path d="M3 7l9 6 9-6"/&gt;&lt;/svg&gt;Inbox&lt;/div&gt;&lt;p&gt;Scroll down and the bar tucks away to give you room; scroll up and it returns.&lt;/p&gt;&lt;p&gt;The behaviour is finished; the style is yours.&lt;/p&gt;&lt;p&gt;React, Tailwind, Motion — here, plain CSS and JS.&lt;/p&gt;&lt;p&gt;Keep going to see it hide and show.&lt;/p&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
       </div>
@@ -369,46 +559,78 @@
     <!-- ========== DATA ========== -->
     <section class="v-sec" id="data">
       <div class="v-sec__head"><h2>Data</h2><p>Numbers that move only when they change.</p></div>
-      <div class="ix">
+      <div class="v-grid">
 
-        <article class="ix-card" data-filter data-name="Sortable Table">
-          <div class="ix-card__stage start" style="overflow-x:auto"><div class="srt"><table><thead><tr><th>Name<span class="ar"></span></th><th data-num>Users<span class="ar"></span></th><th data-num>MRR<span class="ar"></span></th></tr></thead><tbody><tr><td>Aura</td><td>248</td><td>$1,240</td></tr><tr><td>Bento</td><td>512</td><td>$860</td></tr><tr><td>Cobalt</td><td>96</td><td>$2,310</td></tr></tbody></table></div></div>
-          <div class="ix-card__foot"><b>Sortable Table</b><span>click a header</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Sortable Table">
+          <div class="viewer__bar"><span class="viewer__name">Sortable Table</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage start" style="overflow-x:auto"><div class="srt"><table><thead><tr><th>Name<span class="ar"></span></th><th data-num>Users<span class="ar"></span></th><th data-num>MRR<span class="ar"></span></th></tr></thead><tbody><tr><td>Aura</td><td>248</td><td>$1,240</td></tr><tr><td>Bento</td><td>512</td><td>$860</td></tr><tr><td>Cobalt</td><td>96</td><td>$2,310</td></tr></tbody></table></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="srt"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Name&lt;span class="ar"&gt;&lt;/span&gt;&lt;/th&gt;&lt;th data-num&gt;Users&lt;span class="ar"&gt;&lt;/span&gt;&lt;/th&gt;&lt;th data-num&gt;MRR&lt;span class="ar"&gt;&lt;/span&gt;&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Aura&lt;/td&gt;&lt;td&gt;248&lt;/td&gt;&lt;td&gt;$1,240&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Bento&lt;/td&gt;&lt;td&gt;512&lt;/td&gt;&lt;td&gt;$860&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cobalt&lt;/td&gt;&lt;td&gt;96&lt;/td&gt;&lt;td&gt;$2,310&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Filter Grid">
-          <div class="ix-card__stage col" style="padding:16px"><div class="filg" style="width:100%"><div class="filg__chips"><button class="on" data-f="all">All</button><button data-f="ui">UI</button><button data-f="mo">Motion</button></div><div class="filg__grid"><div class="it" data-cat="ui">Button</div><div class="it" data-cat="mo">Ripple</div><div class="it" data-cat="ui">Field</div><div class="it" data-cat="mo">Burst</div></div></div></div>
-          <div class="ix-card__foot"><b>Filter Grid</b><span>chips filter the set</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Filter Grid">
+          <div class="viewer__bar"><span class="viewer__name">Filter Grid</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col" style="padding:16px"><div class="filg" style="width:100%"><div class="filg__chips"><button class="on" data-f="all">All</button><button data-f="ui">UI</button><button data-f="mo">Motion</button></div><div class="filg__grid"><div class="it" data-cat="ui">Button</div><div class="it" data-cat="mo">Ripple</div><div class="it" data-cat="ui">Field</div><div class="it" data-cat="mo">Burst</div></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="filg" style="width:100%"&gt;&lt;div class="filg__chips"&gt;&lt;button class="on" data-f="all"&gt;All&lt;/button&gt;&lt;button data-f="ui"&gt;UI&lt;/button&gt;&lt;button data-f="mo"&gt;Motion&lt;/button&gt;&lt;/div&gt;&lt;div class="filg__grid"&gt;&lt;div class="it" data-cat="ui"&gt;Button&lt;/div&gt;&lt;div class="it" data-cat="mo"&gt;Ripple&lt;/div&gt;&lt;div class="it" data-cat="ui"&gt;Field&lt;/div&gt;&lt;div class="it" data-cat="mo"&gt;Burst&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Value Flash">
-          <div class="ix-card__stage col vflash-w"><div class="vflash">$1,240</div><div style="display:flex;gap:8px"><button class="btn btn--secondary btn--sm" data-vf="-50">−50</button><button class="btn btn--secondary btn--sm" data-vf="120">+120</button></div></div>
-          <div class="ix-card__foot"><b>Value Flash</b><span>a pulse on change</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Value Flash">
+          <div class="viewer__bar"><span class="viewer__name">Value Flash</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col vflash-w"><div class="vflash">$1,240</div><div style="display:flex;gap:8px"><button class="btn btn--secondary btn--sm" data-vf="-50">−50</button><button class="btn btn--secondary btn--sm" data-vf="120">+120</button></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="vflash"&gt;$1,240&lt;/div&gt;&lt;div style="display:flex;gap:8px"&gt;&lt;button class="btn btn--secondary btn--sm" data-vf="-50"&gt;−50&lt;/button&gt;&lt;button class="btn btn--secondary btn--sm" data-vf="120"&gt;+120&lt;/button&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Poll Results">
-          <div class="ix-card__stage"><div class="poll"><div class="opt2"><span class="fill"></span>Motion <span class="pct"></span></div><div class="opt2"><span class="fill"></span>Sound <span class="pct"></span></div><div class="opt2"><span class="fill"></span>Both <span class="pct"></span></div></div></div>
-          <div class="ix-card__foot"><b>Poll Results</b><span>vote, then bars reveal</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Poll Results">
+          <div class="viewer__bar"><span class="viewer__name">Poll Results</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="poll"><div class="opt2"><span class="fill"></span>Motion <span class="pct"></span></div><div class="opt2"><span class="fill"></span>Sound <span class="pct"></span></div><div class="opt2"><span class="fill"></span>Both <span class="pct"></span></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="poll"&gt;&lt;div class="opt2"&gt;&lt;span class="fill"&gt;&lt;/span&gt;Motion &lt;span class="pct"&gt;&lt;/span&gt;&lt;/div&gt;&lt;div class="opt2"&gt;&lt;span class="fill"&gt;&lt;/span&gt;Sound &lt;span class="pct"&gt;&lt;/span&gt;&lt;/div&gt;&lt;div class="opt2"&gt;&lt;span class="fill"&gt;&lt;/span&gt;Both &lt;span class="pct"&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Segment Meter">
-          <div class="ix-card__stage col" data-ix-meter="6"><div class="meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div style="display:flex;gap:8px"><button class="btn btn--secondary btn--sm" data-meter="-1">−</button><button class="btn btn--secondary btn--sm" data-meter="1">+</button></div></div>
-          <div class="ix-card__foot"><b>Segment Meter</b><span>fills a notch at a time</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Segment Meter">
+          <div class="viewer__bar"><span class="viewer__name">Segment Meter</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col" data-ix-meter="6"><div class="meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div style="display:flex;gap:8px"><button class="btn btn--secondary btn--sm" data-meter="-1">−</button><button class="btn btn--secondary btn--sm" data-meter="1">+</button></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="meter"&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;/div&gt;&lt;div style="display:flex;gap:8px"&gt;&lt;button class="btn btn--secondary btn--sm" data-meter="-1"&gt;−&lt;/button&gt;&lt;button class="btn btn--secondary btn--sm" data-meter="1"&gt;+&lt;/button&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Spark Bars">
-          <div class="ix-card__stage col"><div class="spark" id="sp1"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button class="btn btn--secondary btn--sm" data-ix-spark="sp1">Shuffle</button></div>
-          <div class="ix-card__foot"><b>Spark Bars</b><span>heights ease to new data</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Spark Bars">
+          <div class="viewer__bar"><span class="viewer__name">Spark Bars</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="spark" id="sp1"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button class="btn btn--secondary btn--sm" data-ix-spark="sp1">Shuffle</button></div>
+          <div class="viewer__code"><pre><code>&lt;div class="spark" id="sp1"&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;/div&gt;&lt;button class="btn btn--secondary btn--sm" data-ix-spark="sp1"&gt;Shuffle&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Quota Ring">
-          <div class="ix-card__stage col"><div class="ring" id="rg1" data-v="65"><svg width="96" height="96"><circle cx="48" cy="48" r="42" fill="none" stroke="var(--soft)" stroke-width="8"/><circle class="ring__bar" cx="48" cy="48" r="42" fill="none" stroke="var(--accent)" stroke-width="8" stroke-linecap="round"/></svg><div class="ring__t"></div></div><button class="btn btn--secondary btn--sm" data-ix-ring="rg1">+15%</button></div>
-          <div class="ix-card__foot"><b>Quota Ring</b><span>sweeps to the value</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Quota Ring">
+          <div class="viewer__bar"><span class="viewer__name">Quota Ring</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="ring" id="rg1" data-v="65"><svg width="96" height="96"><circle cx="48" cy="48" r="42" fill="none" stroke="var(--soft)" stroke-width="8"/><circle class="ring__bar" cx="48" cy="48" r="42" fill="none" stroke="var(--accent)" stroke-width="8" stroke-linecap="round"/></svg><div class="ring__t"></div></div><button class="btn btn--secondary btn--sm" data-ix-ring="rg1">+15%</button></div>
+          <div class="viewer__code"><pre><code>&lt;div class="ring" id="rg1" data-v="65"&gt;&lt;svg width="96" height="96"&gt;&lt;circle cx="48" cy="48" r="42" fill="none" stroke="var(--soft)" stroke-width="8"/&gt;&lt;circle class="ring__bar" cx="48" cy="48" r="42" fill="none" stroke="var(--accent)" stroke-width="8" stroke-linecap="round"/&gt;&lt;/svg&gt;&lt;div class="ring__t"&gt;&lt;/div&gt;&lt;/div&gt;&lt;button class="btn btn--secondary btn--sm" data-ix-ring="rg1"&gt;+15%&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Heat Cells">
-          <div class="ix-card__stage col"><div class="heat" id="ht1"></div><button class="btn btn--secondary btn--sm" data-ix-heat="ht1">Shuffle</button></div>
-          <div class="ix-card__foot"><b>Heat Cells</b><span>density as shade</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Heat Cells">
+          <div class="viewer__bar"><span class="viewer__name">Heat Cells</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="heat" id="ht1"></div><button class="btn btn--secondary btn--sm" data-ix-heat="ht1">Shuffle</button></div>
+          <div class="viewer__code"><pre><code>&lt;div class="heat" id="ht1"&gt;&lt;/div&gt;&lt;button class="btn btn--secondary btn--sm" data-ix-heat="ht1"&gt;Shuffle&lt;/button&gt;</code></pre></div>
         </article>
 
       </div>
@@ -417,51 +639,87 @@
     <!-- ========== GESTURES & MEDIA ========== -->
     <section class="v-sec" id="gestures">
       <div class="v-sec__head"><h2>Gestures &amp; media</h2><p>Direct manipulation — drag, hold, swipe.</p></div>
-      <div class="ix">
+      <div class="v-grid">
 
-        <article class="ix-card" data-filter data-name="Slider Detents">
-          <div class="ix-card__stage"><div class="detent" data-labels="0.5×,0.75×,1.00×,1.25×,1.5×,2×"><div class="detent__val"></div><input type="range" min="0" max="5" value="2"><div class="detent__ticks"><span>½×</span><span>¾×</span><span>1×</span><span>1¼</span><span>1½</span><span>2×</span></div></div></div>
-          <div class="ix-card__foot"><b>Slider Detents</b><span>stops you can feel &amp; hear</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Slider Detents">
+          <div class="viewer__bar"><span class="viewer__name">Slider Detents</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="detent" data-labels="0.5×,0.75×,1.00×,1.25×,1.5×,2×"><div class="detent__val"></div><input type="range" min="0" max="5" value="2"><div class="detent__ticks"><span>½×</span><span>¾×</span><span>1×</span><span>1¼</span><span>1½</span><span>2×</span></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="detent" data-labels="0.5×,0.75×,1.00×,1.25×,1.5×,2×"&gt;&lt;div class="detent__val"&gt;&lt;/div&gt;&lt;input type="range" min="0" max="5" value="2"&gt;&lt;div class="detent__ticks"&gt;&lt;span&gt;½×&lt;/span&gt;&lt;span&gt;¾×&lt;/span&gt;&lt;span&gt;1×&lt;/span&gt;&lt;span&gt;1¼&lt;/span&gt;&lt;span&gt;1½&lt;/span&gt;&lt;span&gt;2×&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Swipe Deck">
-          <div class="ix-card__stage col"><div class="deck" id="dk1"><div class="sw" style="background:linear-gradient(135deg,#888,#ccc);color:#111">A</div><div class="sw" style="background:linear-gradient(135deg,#444,#888)">B</div><div class="sw" style="background:linear-gradient(135deg,#111,#444)">C</div></div><div style="display:flex;gap:8px"><button class="btn btn--secondary btn--sm" data-deck-skip="dk1">Skip</button><button class="btn btn--primary btn--sm" data-deck-like="dk1">Like</button></div></div>
-          <div class="ix-card__foot"><b>Swipe Deck</b><span>drag or use the buttons</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Swipe Deck">
+          <div class="viewer__bar"><span class="viewer__name">Swipe Deck</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="deck" id="dk1"><div class="sw" style="background:linear-gradient(135deg,#888,#ccc);color:#111">A</div><div class="sw" style="background:linear-gradient(135deg,#444,#888)">B</div><div class="sw" style="background:linear-gradient(135deg,#111,#444)">C</div></div><div style="display:flex;gap:8px"><button class="btn btn--secondary btn--sm" data-deck-skip="dk1">Skip</button><button class="btn btn--primary btn--sm" data-deck-like="dk1">Like</button></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="deck" id="dk1"&gt;&lt;div class="sw" style="background:linear-gradient(135deg,#888,#ccc);color:#111"&gt;A&lt;/div&gt;&lt;div class="sw" style="background:linear-gradient(135deg,#444,#888)"&gt;B&lt;/div&gt;&lt;div class="sw" style="background:linear-gradient(135deg,#111,#444)"&gt;C&lt;/div&gt;&lt;/div&gt;&lt;div style="display:flex;gap:8px"&gt;&lt;button class="btn btn--secondary btn--sm" data-deck-skip="dk1"&gt;Skip&lt;/button&gt;&lt;button class="btn btn--primary btn--sm" data-deck-like="dk1"&gt;Like&lt;/button&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Reorder List">
-          <div class="ix-card__stage start"><ul class="reorder"><li><span class="grip"><i></i><i></i><i></i></span>First</li><li><span class="grip"><i></i><i></i><i></i></span>Second</li><li><span class="grip"><i></i><i></i><i></i></span>Third</li></ul></div>
-          <div class="ix-card__foot"><b>Reorder List</b><span>drag to reorder</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Reorder List">
+          <div class="viewer__bar"><span class="viewer__name">Reorder List</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage start"><ul class="reorder"><li><span class="grip"><i></i><i></i><i></i></span>First</li><li><span class="grip"><i></i><i></i><i></i></span>Second</li><li><span class="grip"><i></i><i></i><i></i></span>Third</li></ul></div>
+          <div class="viewer__code"><pre><code>&lt;ul class="reorder"&gt;&lt;li&gt;&lt;span class="grip"&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;First&lt;/li&gt;&lt;li&gt;&lt;span class="grip"&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;Second&lt;/li&gt;&lt;li&gt;&lt;span class="grip"&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;Third&lt;/li&gt;&lt;/ul&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Long Press">
-          <div class="ix-card__stage"><div class="longp"><span class="longp__fill"></span><span class="longp__lbl">Hold me</span></div></div>
-          <div class="ix-card__foot"><b>Long Press</b><span>hold to trigger</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Long Press">
+          <div class="viewer__bar"><span class="viewer__name">Long Press</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="longp"><span class="longp__fill"></span><span class="longp__lbl">Hold me</span></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="longp"&gt;&lt;span class="longp__fill"&gt;&lt;/span&gt;&lt;span class="longp__lbl"&gt;Hold me&lt;/span&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Lightbox">
-          <div class="ix-card__stage"><div class="lb"><div class="lb__thumb" data-ix-lb style="background:linear-gradient(135deg,#222,#777)"></div></div><div class="lb-scrim"></div><div class="lb__big"></div></div>
-          <div class="ix-card__foot"><b>Lightbox</b><span>tap to zoom</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Lightbox">
+          <div class="viewer__bar"><span class="viewer__name">Lightbox</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage clip"><div class="lb"><div class="lb__thumb" data-ix-lb style="background:linear-gradient(135deg,#222,#777)"></div></div><div class="lb-scrim"></div><div class="lb__big"></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="lb"&gt;&lt;div class="lb__thumb" data-ix-lb style="background:linear-gradient(135deg,#222,#777)"&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="lb-scrim"&gt;&lt;/div&gt;&lt;div class="lb__big"&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Text Reveal">
-          <div class="ix-card__stage col"><div class="reveal-t" id="rv1" data-text="Small things, finished."></div><button class="btn btn--ghost btn--sm" data-ix-reveal="rv1">Replay</button></div>
-          <div class="ix-card__foot"><b>Text Reveal</b><span>words rise in sequence</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Text Reveal">
+          <div class="viewer__bar"><span class="viewer__name">Text Reveal</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="reveal-t" id="rv1" data-text="Small things, finished."></div><button class="btn btn--ghost btn--sm" data-ix-reveal="rv1">Replay</button></div>
+          <div class="viewer__code"><pre><code>&lt;div class="reveal-t" id="rv1" data-text="Small things, finished."&gt;&lt;/div&gt;&lt;button class="btn btn--ghost btn--sm" data-ix-reveal="rv1"&gt;Replay&lt;/button&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Logo Marquee">
-          <div class="ix-card__stage"><div class="marq"><div class="marq__t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l9 16H3z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l9 16H3z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg></div></div></div>
-          <div class="ix-card__foot"><b>Logo Marquee</b><span>seamless · hover to pause</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Logo Marquee">
+          <div class="viewer__bar"><span class="viewer__name">Logo Marquee</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="marq"><div class="marq__t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l9 16H3z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l9 16H3z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="marq"&gt;&lt;div class="marq__t"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;circle cx="12" cy="12" r="9"/&gt;&lt;/svg&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;rect x="4" y="4" width="16" height="16" rx="3"/&gt;&lt;/svg&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M12 3l9 16H3z"/&gt;&lt;/svg&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/&gt;&lt;/svg&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M12 2v20M2 12h20"/&gt;&lt;/svg&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;circle cx="12" cy="12" r="9"/&gt;&lt;/svg&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;rect x="4" y="4" width="16" height="16" rx="3"/&gt;&lt;/svg&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M12 3l9 16H3z"/&gt;&lt;/svg&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/&gt;&lt;/svg&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M12 2v20M2 12h20"/&gt;&lt;/svg&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Blur-up Image">
-          <div class="ix-card__stage"><div class="blur"><div class="blur__img" style="background:linear-gradient(135deg,#1a1a1a,#666,#ddd)"></div><div class="blur__spin"><span class="spinner"></span></div></div></div>
-          <div class="ix-card__foot"><b>Blur-up Image</b><span>tap to reload — blur to sharp</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Blur-up Image">
+          <div class="viewer__bar"><span class="viewer__name">Blur-up Image</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="blur"><div class="blur__img" style="background:linear-gradient(135deg,#1a1a1a,#666,#ddd)"></div><div class="blur__spin"><span class="spinner"></span></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="blur"&gt;&lt;div class="blur__img" style="background:linear-gradient(135deg,#1a1a1a,#666,#ddd)"&gt;&lt;/div&gt;&lt;div class="blur__spin"&gt;&lt;span class="spinner"&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
-        <article class="ix-card" data-filter data-name="Show More">
-          <div class="ix-card__stage start"><div class="showmore"><div class="showmore__txt">Software feels cheap in the half-second after a click. The fade a beat too slow. The spinner outliving the request. The row that jumps as it loads. Aura argues the behaviour out to the frame, so the style is all that's left for you to decide.</div><button><span>Show more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button></div></div>
-          <div class="ix-card__foot"><b>Show More</b><span>clamp expands smoothly</span></div>
+        <article class="viewer" data-viewer data-filter data-name="Show More">
+          <div class="viewer__bar"><span class="viewer__name">Show More</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage start"><div class="showmore"><div class="showmore__txt">Software feels cheap in the half-second after a click. The fade a beat too slow. The spinner outliving the request. The row that jumps as it loads. Aura argues the behaviour out to the frame, so the style is all that's left for you to decide.</div><button><span>Show more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="showmore"&gt;&lt;div class="showmore__txt"&gt;Software feels cheap in the half-second after a click. The fade a beat too slow. The spinner outliving the request. The row that jumps as it loads. Aura argues the behaviour out to the frame, so the style is all that's left for you to decide.&lt;/div&gt;&lt;button&gt;&lt;span&gt;Show more&lt;/span&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"&gt;&lt;path d="M6 9l6 6 6-6"/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;</code></pre></div>
         </article>
 
       </div>

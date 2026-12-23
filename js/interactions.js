@@ -167,7 +167,7 @@
   $$('.keys').forEach(w=>{ const map={};$$('.kbd',w).forEach(k=>map[(k.dataset.key||k.textContent).toLowerCase()]=k);
     window.addEventListener('keydown',e=>{ const k=map[e.key.toLowerCase()]||map[({'Meta':'⌘','Control':'ctrl','Shift':'⇧','Alt':'⌥'})[e.key]]; });
     // visual: highlight on any keydown if focused inside the card
-    const card=w.closest('.ix-card');
+    const card=w.closest('.viewer');
     card&&card.addEventListener('keydown',e=>{ const k=map[e.key.toLowerCase()]; if(k){ k.classList.add('down'); sfx.tick(); setTimeout(()=>k.classList.remove('down'),140);} });
     card&&card.setAttribute('tabindex','0');
   });
@@ -231,13 +231,13 @@
     setCur(0);
   });
   // drawer
-  $$('[data-ix-drawer]').forEach(b=>{ const wrap=b.closest('.ix-card__stage'); const dr=$('.drawer',wrap), sc=$('.drawer-scrim',wrap);
+  $$('[data-ix-drawer]').forEach(b=>{ const wrap=b.closest('.viewer__stage'); const dr=$('.drawer',wrap), sc=$('.drawer-scrim',wrap);
     b.addEventListener('click',()=>{ dr.classList.add('open'); sc.classList.add('open'); sfx.whoosh(); });
     const close=()=>{ dr.classList.remove('open'); sc.classList.remove('open'); sfx.whoosh(); };
     sc.addEventListener('click',close); $$('[data-drawer-close]',dr).forEach(x=>x.addEventListener('click',close));
   });
   // context menu
-  $$('[data-ix-ctx]').forEach(area=>{ const menu=$('.ctx',area.closest('.ix-card__stage'));
+  $$('[data-ix-ctx]').forEach(area=>{ const menu=$('.ctx',area.closest('.viewer__stage'));
     area.addEventListener('contextmenu',e=>{ e.preventDefault(); const r=area.getBoundingClientRect();
       menu.style.left=(e.clientX-r.left)+'px'; menu.style.top=(e.clientY-r.top)+'px'; menu.classList.add('open'); sfx.pop(); });
     document.addEventListener('click',()=>menu.classList.remove('open'));
@@ -364,7 +364,7 @@
     w.addEventListener('pointerup',cancel); w.addEventListener('pointerleave',cancel);
   });
   // lightbox
-  $$('[data-ix-lb]').forEach(th=>{ const stage=th.closest('.ix-card__stage'); const big=$('.lb__big',stage), sc=$('.lb-scrim',stage);
+  $$('[data-ix-lb]').forEach(th=>{ const stage=th.closest('.viewer__stage'); const big=$('.lb__big',stage), sc=$('.lb-scrim',stage);
     th.addEventListener('click',()=>{ big.style.background=getComputedStyle(th).background; big.classList.add('open'); sc.classList.add('open'); sfx.pop(); });
     const close=()=>{ big.classList.remove('open'); sc.classList.remove('open'); sfx.whoosh(); };
     sc.addEventListener('click',close); big.addEventListener('click',close);

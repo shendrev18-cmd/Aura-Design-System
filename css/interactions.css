@@ -5,14 +5,9 @@
    ========================================================= */
 
 /* ---- gallery grid + demo card ---- */
-.ix{display:grid;grid-template-columns:repeat(auto-fill,minmax(304px,1fr));gap:18px}
-.ix-card{border:1px solid var(--border);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow-sm);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .3s var(--ease),transform .3s var(--ease)}
-.ix-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
-.ix-card__stage{padding:26px 22px;min-height:172px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;background:var(--bg);flex:1;position:relative;overflow:hidden}
-.ix-card__stage.col{flex-direction:column}
-.ix-card__foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;border-top:1px solid var(--border)}
-.ix-card__foot b{font-size:13.5px;font-weight:600}
-.ix-card__foot span{font-size:12px;color:var(--text-3);text-align:right}
+/* Interactions demos reuse the shared .viewer (Preview / Code / Copy) shell */
+.viewer__stage{position:relative}
+.viewer__stage.clip{overflow:hidden}
 
 /* sound toggle in page header */
 .sound-toggle{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 15px;border-radius:var(--r-full);background:var(--soft);color:var(--text);font-size:13.5px;font-weight:600;transition:all var(--dur) var(--ease)}
