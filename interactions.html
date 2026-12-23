@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactions — Aura</title>
+<meta name="description" content="63 micro-interactions — motion, interactivity and sound. Buttons, forms, overlays, scroll, data and gestures. Black & white, light and dark.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/aura.css">
+<link rel="stylesheet" href="css/interactions.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav__bar">
+    <a href="index.html" class="brand"><span class="mark">A</span>Aura</a>
+    <div class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="components.html">Components</a>
+      <a href="interactions.html" class="active">Interactions</a>
+      <a href="icons.html">Icons</a>
+      <a href="gradients.html">Gradients</a>
+      <a href="foundations.html">Foundations</a>
+    </div>
+    <div class="nav__spacer"></div>
+    <div class="nav__right">
+      <button class="tt" data-theme-toggle aria-label="Toggle theme" title="Toggle light / dark">
+        <svg class="sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a href="https://github.com/shendrev18-cmd/Aura-Design-System" class="btn btn--primary btn--sm">GitHub</a>
+      <button class="burger" id="burger" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+  <div class="nav__menu">
+    <a href="index.html">Home</a>
+    <a href="components.html">Components</a>
+    <a href="interactions.html" class="active">Interactions</a>
+    <a href="icons.html">Icons</a>
+    <a href="gradients.html">Gradients</a>
+    <a href="foundations.html">Foundations</a>
+    <a href="https://github.com/shendrev18-cmd/Aura-Design-System">GitHub</a>
+  </div>
+</nav>
+
+<div class="shell">
+  <aside class="lib-nav">
+    <label class="lib-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><input id="libSearch" type="search" placeholder="Search 63…" aria-label="Search interactions"><kbd>⌘K</kbd></label>
+    <div class="lib-group">
+      <h5>Library</h5>
+      <a href="components.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Components</a>
+      <a href="interactions.html" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg>Interactions</a>
+      <a href="icons.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 6.8L21 9l-5.2 4.3L17.5 21 12 16.9 6.5 21l1.7-7.7L3 9l6.6-.2z"/></svg>Icons</a>
+      <a href="gradients.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18"/></svg>Gradients</a>
+      <a href="foundations.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Foundations</a>
+    </div>
+    <div class="lib-group onpage">
+      <h5>On this page</h5>
+      <a href="#actions">Buttons &amp; actions</a>
+      <a href="#forms">Forms &amp; inputs</a>
+      <a href="#feedback">Loading &amp; feedback</a>
+      <a href="#overlays">Overlays</a>
+      <a href="#navigation">Navigation</a>
+      <a href="#scroll">Scroll</a>
+      <a href="#data">Data</a>
+      <a href="#gestures">Gestures &amp; media</a>
+    </div>
+  </aside>
+
+  <main class="lib-main">
+    <div class="page-head" style="text-align:left;padding:8px 0 22px">
+      <h1 style="font-size:clamp(30px,4.6vw,44px)">Interactions</h1>
+      <p style="margin:0 0 16px">All 63 micro-interactions, rebuilt in Aura — smooth motion, real interactivity, and a little <b>sound</b>. Hover, click, hold, drag.</p>
+      <button class="sound-toggle" data-sound-toggle aria-label="Toggle sound">
+        <span class="on-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a9 9 0 0 1 0 14"/></svg></span>
+        <span class="off-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M22 9l-6 6M16 9l6 6"/></svg></span>
+        <span class="lbl">Sound</span>
+      </button>
+    </div>
+
+    <div class="v-empty" id="libEmpty">Nothing matches that search.</div>
+
+    <!-- ========== BUTTONS & ACTIONS ========== -->
+    <section class="v-sec" id="actions">
+      <div class="v-sec__head"><h2>Buttons &amp; actions</h2><p>The half-second after a click, finished.</p></div>
+      <div class="ix">
+
+        <article class="ix-card" data-filter data-name="Copy Button">
+          <div class="ix-card__stage"><button class="btn btn--secondary" data-copy="hello@interior.dev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy email</span></button></div>
+          <div class="ix-card__foot"><b>Copy Button</b><span>check on success</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Loading Button">
+          <div class="ix-card__stage"><button class="btn btn--primary" data-ix-load>Publish</button></div>
+          <div class="ix-card__foot"><b>Loading Button</b><span>label changes, button stays put</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Hold to Confirm">
+          <div class="ix-card__stage"><button class="btn btn--secondary hold" data-label="Workspace deleted">Hold to delete<span class="hold__fill"></span></button></div>
+          <div class="ix-card__foot"><b>Hold to Confirm</b><span>a moment to change your mind</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Like Burst">
+          <div class="ix-card__stage"><button class="like" data-n="128"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/></svg><span class="like__n">128</span></button></div>
+          <div class="ix-card__foot"><b>Like Burst</b><span>even a second tap is considered</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Ripple">
+          <div class="ix-card__stage"><button class="btn btn--primary ripple">Tap for ripple</button></div>
+          <div class="ix-card__foot"><b>Ripple</b><span>ink from the point of contact</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Icon Morph">
+          <div class="ix-card__stage"><button class="morph" aria-label="Toggle"><svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div>
+          <div class="ix-card__foot"><b>Icon Morph</b><span>menu ↔ close, cross-faded</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Press Depth">
+          <div class="ix-card__stage"><button class="btn btn--secondary press">Press me</button></div>
+          <div class="ix-card__foot"><b>Press Depth</b><span>a real downstroke</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Reaction Bar">
+          <div class="ix-card__stage"><div class="react">
+            <button aria-label="Love"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/></svg></button>
+            <button aria-label="Star"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></button>
+            <button aria-label="Bolt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg></button>
+            <button aria-label="Up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 14l5-5 5 5"/></svg></button>
+            <button aria-label="Check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></button>
+          </div></div>
+          <div class="ix-card__foot"><b>Reaction Bar</b><span>one pick, with a pop</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Status Tag">
+          <div class="ix-card__stage"><button class="stag"><span class="d"></span><span class="stag__l">Draft</span></button></div>
+          <div class="ix-card__foot"><b>Status Tag</b><span>click to cycle state</span></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== FORMS & INPUTS ========== -->
+    <section class="v-sec" id="forms">
+      <div class="v-sec__head"><h2>Forms &amp; inputs</h2><p>Guidance that arrives exactly when it's useful.</p></div>
+      <div class="ix">
+
+        <article class="ix-card" data-filter data-name="Floating Label">
+          <div class="ix-card__stage"><div class="fl"><input id="fl1" type="text"><label for="fl1">Email address</label></div></div>
+          <div class="ix-card__foot"><b>Floating Label</b><span>label lifts, never hides</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Inline Validation">
+          <div class="ix-card__stage col"><div class="iv"><input type="email" placeholder="you@email.com"><svg class="iv__ic ok-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 6"/></svg><svg class="iv__ic bad-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6L6 18M6 6l12 12"/></svg><div class="iv__msg"></div></div></div>
+          <div class="ix-card__foot"><b>Inline Validation</b><span>checked as you type</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Password Strength">
+          <div class="ix-card__stage"><div class="pw"><input type="password" placeholder="Password"><div class="pw__bars"><i></i><i></i><i></i><i></i></div><div class="pw__lbl"></div></div></div>
+          <div class="ix-card__foot"><b>Password Strength</b><span>four bars, live</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="OTP Input">
+          <div class="ix-card__stage"><div class="otp" style="width:208px"><div class="otp__row" data-otp><input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1"></div></div></div>
+          <div class="ix-card__foot"><b>OTP Input</b><span>auto-advance</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Tag Input">
+          <div class="ix-card__stage"><div class="tagin"><span class="chip">Design<button aria-label="Remove">&times;</button></span><span class="chip">Motion<button aria-label="Remove">&times;</button></span><input placeholder="Add tag…"></div></div>
+          <div class="ix-card__foot"><b>Tag Input</b><span>Enter to add, ⌫ to remove</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Expanding Search">
+          <div class="ix-card__stage"><div class="exps"><button aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg></button><input placeholder="Search…"></div></div>
+          <div class="ix-card__foot"><b>Expanding Search</b><span>icon unfolds to a field</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Spring Switch">
+          <div class="ix-card__stage"><div class="spring"><button class="switch" role="switch" aria-checked="true" aria-label="Toggle"></button></div></div>
+          <div class="ix-card__foot"><b>Spring Switch</b><span>a knob with momentum</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Number Stepper">
+          <div class="ix-card__stage"><div class="step"><button aria-label="Decrease"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14"/></svg></button><div class="step__v"><b>2</b></div><button aria-label="Increase"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
+          <div class="ix-card__foot"><b>Number Stepper</b><span>the digit rolls</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Shortcut Keys">
+          <div class="ix-card__stage col"><div class="keys"><span class="kbd" data-key="meta">⌘</span><span class="kbd" data-key="k">K</span></div><span style="font-size:12px;color:var(--text-3)">Click the card, then press ⌘ or K</span></div>
+          <div class="ix-card__foot"><b>Shortcut Keys</b><span>keys press when you do</span></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== LOADING & FEEDBACK ========== -->
+    <section class="v-sec" id="feedback">
+      <div class="v-sec__head"><h2>Loading &amp; feedback</h2><p>Waiting, made legible.</p></div>
+      <div class="ix">
+
+        <article class="ix-card" data-filter data-name="Skeleton Swap">
+          <div class="ix-card__stage col"><div class="sk" id="sk1"><div class="sk__sk"><div class="sk__row"><div class="skeleton" style="width:34px;height:34px;border-radius:50%"></div><div style="flex:1;display:flex;flex-direction:column;gap:7px"><div class="skeleton" style="height:10px;width:70%"></div><div class="skeleton" style="height:10px;width:45%"></div></div></div></div><div class="sk__real"><div class="sk__row"><div class="avatar" style="width:34px;height:34px;font-size:12px">AK</div><div><b style="font-size:13.5px">Alex Kim</b><div style="font-size:12px;color:var(--text-3)">Shipped the redesign</div></div></div></div></div><button class="btn btn--secondary btn--sm" data-ix-skel="sk1">Reload</button></div>
+          <div class="ix-card__foot"><b>Skeleton Swap</b><span>placeholder → content</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Progress Bar">
+          <div class="ix-card__stage col"><div class="progress" id="ixp1"><div class="progress__bar" style="width:0%"></div></div><button class="btn btn--secondary btn--sm" data-ix-prog="ixp1">Start</button></div>
+          <div class="ix-card__foot"><b>Progress Bar</b><span>determinate, to the frame</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Load More">
+          <div class="ix-card__stage col"><div class="loadmore" id="lm1"><div class="row"><span class="av"></span> Item 1</div><div class="row"><span class="av"></span> Item 2</div><button class="btn btn--secondary btn--sm" data-ix-more="lm1">Load more</button></div></div>
+          <div class="ix-card__foot"><b>Load More</b><span>rows stagger in</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Streaming Text">
+          <div class="ix-card__stage col"><div class="stream" id="st1" data-text="Software feels cheap in the half-second after a click. Aura fixes that half-second."></div><button class="btn btn--secondary btn--sm" data-ix-stream="st1">Stream</button></div>
+          <div class="ix-card__foot"><b>Streaming Text</b><span>word by word, with a caret</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Task Steps">
+          <div class="ix-card__stage col"><div class="tasks" id="tk1"><div class="t"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg></span>Clone repository</div><div class="t"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg></span>Install packages</div><div class="t"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg></span>Build &amp; deploy</div></div><button class="btn btn--secondary btn--sm" data-ix-tasks="tk1">Run</button></div>
+          <div class="ix-card__foot"><b>Task Steps</b><span>one checks after another</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Live Activity">
+          <div class="ix-card__stage col"><div class="island" id="isl1"><span class="dotp"></span><span class="ttl">Downloading…</span><span class="end">42%</span></div><button class="btn btn--secondary btn--sm" data-ix-island="isl1">Advance</button></div>
+          <div class="ix-card__foot"><b>Live Activity</b><span>a glanceable status pill</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Collapsible Banner">
+          <div class="ix-card__stage col"><div class="banner" id="bn1"><div class="banner__in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:17px;flex-shrink:0"><circle cx="12" cy="12" r="10"/><path d="M12 16v-5M12 8h.01"/></svg><div><b style="font-size:12.5px">Trial ending</b><div style="color:var(--text-2)">3 days left on your plan.</div></div><button data-ix-banner aria-label="Dismiss" style="margin-left:auto;color:var(--text-3)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div></div><button class="btn btn--ghost btn--sm" data-ix-banner-reset="bn1">Restore</button></div>
+          <div class="ix-card__foot"><b>Collapsible Banner</b><span>dismiss, cleanly</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Presence Avatars">
+          <div class="ix-card__stage col"><div class="presence" id="pr1"><div class="av">AK<span class="pdot"></span></div><div class="av">MR<span class="pdot"></span></div><div class="av">TL<span class="pdot"></span></div></div><button class="btn btn--secondary btn--sm" data-ix-join="pr1">Toggle member</button></div>
+          <div class="ix-card__foot"><b>Presence Avatars</b><span>who's here, live</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Typing Indicator">
+          <div class="ix-card__stage" data-ix-typing style="cursor:pointer"><div class="typing"><i></i><i></i><i></i></div><div class="ix-msg" style="font-size:13.5px;background:var(--soft);padding:10px 14px;border-radius:var(--r)">Hey — just shipped it.</div></div>
+          <div class="ix-card__foot"><b>Typing Indicator</b><span>click: dots → message</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="New Items Pill">
+          <div class="ix-card__stage col"><span class="newpill" id="np1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>3 new posts</span><button class="btn btn--secondary btn--sm" data-ix-newpill="np1">Simulate</button></div>
+          <div class="ix-card__foot"><b>New Items Pill</b><span>slides in from the top</span></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== OVERLAYS ========== -->
+    <section class="v-sec" id="overlays">
+      <div class="v-sec__head"><h2>Overlays</h2><p>Enter and leave without a jolt.</p></div>
+      <div class="ix">
+
+        <article class="ix-card" data-filter data-name="Modal">
+          <div class="ix-card__stage"><button class="btn btn--primary" data-modal-open="ixModal">Open modal</button></div>
+          <div class="ix-card__foot"><b>Modal</b><span>scrim · Escape</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Popover">
+          <div class="ix-card__stage"><div class="pop"><button class="btn btn--secondary" data-pop>Shortcuts <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"><path d="M6 9l6 6 6-6"/></svg></button><div class="pop__p"><h5>Keyboard</h5><p>⌘K opens search · ⌘/ toggles help · Esc closes anything.</p></div></div></div>
+          <div class="ix-card__foot"><b>Popover</b><span>springs from the trigger</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Tooltip Group">
+          <div class="ix-card__stage"><div style="display:flex;gap:8px"><span class="tip"><button class="btn btn--secondary btn--icon" style="font-weight:700">B</button><span class="tip__bubble">Bold</span></span><span class="tip"><button class="btn btn--secondary btn--icon" style="font-style:italic">I</button><span class="tip__bubble">Italic</span></span><span class="tip"><button class="btn btn--secondary btn--icon" style="text-decoration:underline">U</button><span class="tip__bubble">Underline</span></span></div></div>
+          <div class="ix-card__foot"><b>Tooltip Group</b><span>a little patience, then none</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Command Palette">
+          <div class="ix-card__stage"><div class="cmdk"><div class="cmdk__in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><input placeholder="Type a command…"></div><div class="cmdk__list"><a class="cur"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>New file</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Duplicate</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Rename</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Delete</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8M4.6 9a1.6 1.6 0 0 0-.3-1.8"/></svg>Settings</a></div></div></div>
+          <div class="ix-card__foot"><b>Command Palette</b><span>type, ↑↓, Enter</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Drawer">
+          <div class="ix-card__stage"><button class="btn btn--secondary" data-ix-drawer>Open drawer</button><div class="drawer-scrim"></div><div class="drawer"><h4>Settings</h4><p>A panel that slides from the edge, over a dimmed page.</p><button class="btn btn--secondary btn--sm" data-drawer-close style="margin-top:14px">Close</button></div></div>
+          <div class="ix-card__foot"><b>Drawer</b><span>slides from the edge</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Context Menu">
+          <div class="ix-card__stage"><div class="ctx__hint" data-ix-ctx>Right-click here</div><div class="ctx"><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Edit</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</a><a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Delete</a></div></div>
+          <div class="ix-card__foot"><b>Context Menu</b><span>opens at the cursor</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Dropdown">
+          <div class="ix-card__stage"><div class="menu" data-menu><button class="btn btn--secondary" data-menu-trigger>Options <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"><path d="M6 9l6 6 6-6"/></svg></button><div class="menu__panel"><a href="#overlays"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Edit</a><a href="#overlays"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Duplicate</a><div class="menu__sep"></div><a href="#overlays"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Delete</a></div></div></div>
+          <div class="ix-card__foot"><b>Dropdown</b><span>click-away · Esc</span></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== NAVIGATION ========== -->
+    <section class="v-sec" id="navigation">
+      <div class="v-sec__head"><h2>Navigation</h2><p>The selection travels. Nothing jumps.</p></div>
+      <div class="ix">
+
+        <article class="ix-card" data-filter data-name="Tabs">
+          <div class="ix-card__stage"><div class="tabs" data-tabs><div class="tabs__list"><button aria-selected="true">Day</button><button>Week</button><button>Month</button><span class="tabs__ink"></span></div><div class="tabs__panel">Today at a glance.</div><div class="tabs__panel" hidden>This week’s totals.</div><div class="tabs__panel" hidden>The month in full.</div></div></div>
+          <div class="ix-card__foot"><b>Tabs</b><span>the ink slides</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Segmented Control">
+          <div class="ix-card__stage"><div class="seg" data-seg><span class="seg__pill"></span><button aria-selected="true">Day</button><button>Week</button><button>Month</button><button>Quarter</button></div></div>
+          <div class="ix-card__foot"><b>Segmented Control</b><span>the pill follows</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Accordion">
+          <div class="ix-card__stage"><div class="acc" data-acc style="width:100%;max-width:260px"><div class="acc__item open"><button class="acc__q">What is Aura?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button><div class="acc__a"><div class="in">A black &amp; white component system.</div></div></div><div class="acc__item"><button class="acc__q">Is it free?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button><div class="acc__a"><div class="in">Yes — MIT, forever.</div></div></div></div></div>
+          <div class="ix-card__foot"><b>Accordion</b><span>height eases open</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Wizard Steps">
+          <div class="ix-card__stage"><div class="wiz"><div class="wiz__bar"><span class="s">1</span><span class="ln"></span><span class="s">2</span><span class="ln"></span><span class="s">3</span></div><div class="wiz__body"></div><div class="wiz__nav"><button class="btn btn--secondary btn--sm" data-wiz-back>Back</button><button class="btn btn--primary btn--sm" data-wiz-next>Next</button></div></div></div>
+          <div class="ix-card__foot"><b>Wizard Steps</b><span>progress that fills</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Pagination">
+          <div class="ix-card__stage"><div class="pager" data-pager><button disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button><button data-page aria-current="true">1</button><button data-page>2</button><button data-page>3</button><button aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button></div></div>
+          <div class="ix-card__foot"><b>Pagination</b><span>current page highlighted</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Tree View">
+          <div class="ix-card__stage start"><div class="tree"><ul><li class="br open"><div class="row"><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>src</div><ul><li class="br"><div class="row"><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>components</div><ul><li class="leaf"><div class="row"><svg class="chev" viewBox="0 0 24 24"></svg>button.tsx</div></li><li class="leaf"><div class="row"><svg class="chev" viewBox="0 0 24 24"></svg>modal.tsx</div></li></ul></li><li class="leaf"><div class="row"><svg class="chev" viewBox="0 0 24 24"></svg>index.ts</div></li></ul></li></ul></div></div>
+          <div class="ix-card__foot"><b>Tree View</b><span>branches ease open</span></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== SCROLL ========== -->
+    <section class="v-sec" id="scroll">
+      <div class="v-sec__head"><h2>Scroll</h2><p>Behaviour tied to the scroll position.</p></div>
+      <div class="ix">
+
+        <article class="ix-card" data-filter data-name="Sticky Header">
+          <div class="ix-card__stage" style="padding:0;align-items:stretch"><div class="scrollbox" data-ix-sticky style="width:100%;margin:14px"><div class="sticky-h">Activity</div><p>Scroll this panel. The header condenses once you move past the top, then holds its smaller size.</p><p>Soft, not loud. Rounded corners, gentle shadows, generous whitespace do the work.</p><p>Type and space rank things. Weight and whitespace create hierarchy.</p><p>Accessible by default — roles, aria state, focus rings, keyboard paths.</p></div></div>
+          <div class="ix-card__foot"><b>Sticky Header</b><span>condenses on scroll</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Reading Progress">
+          <div class="ix-card__stage" style="padding:0;align-items:stretch"><div class="scrollbox" data-ix-read style="width:100%;margin:14px"><div class="read-bar"></div><p>A thin bar at the top tracks how far you've read through this panel.</p><p>Small things. Finished. The behaviour is argued out to the frame.</p><p>The fade a beat too slow. The spinner outliving the request. The row that jumps as it loads.</p><p>Here, none of that. Keep scrolling to fill the bar.</p></div></div>
+          <div class="ix-card__foot"><b>Reading Progress</b><span>a bar tracks the scroll</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Scroll Spy">
+          <div class="ix-card__stage" style="padding:0;align-items:stretch"><div class="scrollbox spy" data-ix-spy style="width:100%;margin:14px;padding:12px"><div class="spy__dots"><a class="active"></a><a></a><a></a></div><div style="flex:1"><div data-spy-sec><b style="font-size:13px">Overview</b><p style="padding:6px 0">The dots on the left track the section in view.</p></div><div data-spy-sec style="margin-top:40px"><b style="font-size:13px">Details</b><p style="padding:6px 0">Scroll and watch the active dot move.</p></div><div data-spy-sec style="margin-top:40px"><b style="font-size:13px">Summary</b><p style="padding:6px 0">Click a dot to jump to its section.</p></div></div></div></div>
+          <div class="ix-card__foot"><b>Scroll Spy</b><span>dots mark the section</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Snap Carousel">
+          <div class="ix-card__stage col" style="padding:16px"><div class="carousel" style="width:100%"><div class="carousel__track"><div class="slide" style="background:linear-gradient(135deg,#111,#444)">01</div><div class="slide" style="background:linear-gradient(135deg,#444,#888)">02</div><div class="slide" style="background:linear-gradient(135deg,#888,#ccc);color:#111">03</div></div><div class="carousel__dots"><i class="on"></i><i></i><i></i></div></div></div>
+          <div class="ix-card__foot"><b>Snap Carousel</b><span>slides snap into place</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Hide on Scroll">
+          <div class="ix-card__stage" style="padding:0;align-items:stretch"><div class="scrollbox" data-ix-hos style="width:100%;margin:14px"><div class="hos-bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Inbox</div><p>Scroll down and the bar tucks away to give you room; scroll up and it returns.</p><p>The behaviour is finished; the style is yours.</p><p>React, Tailwind, Motion — here, plain CSS and JS.</p><p>Keep going to see it hide and show.</p></div></div>
+          <div class="ix-card__foot"><b>Hide on Scroll</b><span>out of the way going down</span></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== DATA ========== -->
+    <section class="v-sec" id="data">
+      <div class="v-sec__head"><h2>Data</h2><p>Numbers that move only when they change.</p></div>
+      <div class="ix">
+
+        <article class="ix-card" data-filter data-name="Sortable Table">
+          <div class="ix-card__stage start" style="overflow-x:auto"><div class="srt"><table><thead><tr><th>Name<span class="ar"></span></th><th data-num>Users<span class="ar"></span></th><th data-num>MRR<span class="ar"></span></th></tr></thead><tbody><tr><td>Aura</td><td>248</td><td>$1,240</td></tr><tr><td>Bento</td><td>512</td><td>$860</td></tr><tr><td>Cobalt</td><td>96</td><td>$2,310</td></tr></tbody></table></div></div>
+          <div class="ix-card__foot"><b>Sortable Table</b><span>click a header</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Filter Grid">
+          <div class="ix-card__stage col" style="padding:16px"><div class="filg" style="width:100%"><div class="filg__chips"><button class="on" data-f="all">All</button><button data-f="ui">UI</button><button data-f="mo">Motion</button></div><div class="filg__grid"><div class="it" data-cat="ui">Button</div><div class="it" data-cat="mo">Ripple</div><div class="it" data-cat="ui">Field</div><div class="it" data-cat="mo">Burst</div></div></div></div>
+          <div class="ix-card__foot"><b>Filter Grid</b><span>chips filter the set</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Value Flash">
+          <div class="ix-card__stage col vflash-w"><div class="vflash">$1,240</div><div style="display:flex;gap:8px"><button class="btn btn--secondary btn--sm" data-vf="-50">−50</button><button class="btn btn--secondary btn--sm" data-vf="120">+120</button></div></div>
+          <div class="ix-card__foot"><b>Value Flash</b><span>a pulse on change</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Poll Results">
+          <div class="ix-card__stage"><div class="poll"><div class="opt2"><span class="fill"></span>Motion <span class="pct"></span></div><div class="opt2"><span class="fill"></span>Sound <span class="pct"></span></div><div class="opt2"><span class="fill"></span>Both <span class="pct"></span></div></div></div>
+          <div class="ix-card__foot"><b>Poll Results</b><span>vote, then bars reveal</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Segment Meter">
+          <div class="ix-card__stage col" data-ix-meter="6"><div class="meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div style="display:flex;gap:8px"><button class="btn btn--secondary btn--sm" data-meter="-1">−</button><button class="btn btn--secondary btn--sm" data-meter="1">+</button></div></div>
+          <div class="ix-card__foot"><b>Segment Meter</b><span>fills a notch at a time</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Spark Bars">
+          <div class="ix-card__stage col"><div class="spark" id="sp1"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button class="btn btn--secondary btn--sm" data-ix-spark="sp1">Shuffle</button></div>
+          <div class="ix-card__foot"><b>Spark Bars</b><span>heights ease to new data</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Quota Ring">
+          <div class="ix-card__stage col"><div class="ring" id="rg1" data-v="65"><svg width="96" height="96"><circle cx="48" cy="48" r="42" fill="none" stroke="var(--soft)" stroke-width="8"/><circle class="ring__bar" cx="48" cy="48" r="42" fill="none" stroke="var(--accent)" stroke-width="8" stroke-linecap="round"/></svg><div class="ring__t"></div></div><button class="btn btn--secondary btn--sm" data-ix-ring="rg1">+15%</button></div>
+          <div class="ix-card__foot"><b>Quota Ring</b><span>sweeps to the value</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Heat Cells">
+          <div class="ix-card__stage col"><div class="heat" id="ht1"></div><button class="btn btn--secondary btn--sm" data-ix-heat="ht1">Shuffle</button></div>
+          <div class="ix-card__foot"><b>Heat Cells</b><span>density as shade</span></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== GESTURES & MEDIA ========== -->
+    <section class="v-sec" id="gestures">
+      <div class="v-sec__head"><h2>Gestures &amp; media</h2><p>Direct manipulation — drag, hold, swipe.</p></div>
+      <div class="ix">
+
+        <article class="ix-card" data-filter data-name="Slider Detents">
+          <div class="ix-card__stage"><div class="detent" data-labels="0.5×,0.75×,1.00×,1.25×,1.5×,2×"><div class="detent__val"></div><input type="range" min="0" max="5" value="2"><div class="detent__ticks"><span>½×</span><span>¾×</span><span>1×</span><span>1¼</span><span>1½</span><span>2×</span></div></div></div>
+          <div class="ix-card__foot"><b>Slider Detents</b><span>stops you can feel &amp; hear</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Swipe Deck">
+          <div class="ix-card__stage col"><div class="deck" id="dk1"><div class="sw" style="background:linear-gradient(135deg,#888,#ccc);color:#111">A</div><div class="sw" style="background:linear-gradient(135deg,#444,#888)">B</div><div class="sw" style="background:linear-gradient(135deg,#111,#444)">C</div></div><div style="display:flex;gap:8px"><button class="btn btn--secondary btn--sm" data-deck-skip="dk1">Skip</button><button class="btn btn--primary btn--sm" data-deck-like="dk1">Like</button></div></div>
+          <div class="ix-card__foot"><b>Swipe Deck</b><span>drag or use the buttons</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Reorder List">
+          <div class="ix-card__stage start"><ul class="reorder"><li><span class="grip"><i></i><i></i><i></i></span>First</li><li><span class="grip"><i></i><i></i><i></i></span>Second</li><li><span class="grip"><i></i><i></i><i></i></span>Third</li></ul></div>
+          <div class="ix-card__foot"><b>Reorder List</b><span>drag to reorder</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Long Press">
+          <div class="ix-card__stage"><div class="longp"><span class="longp__fill"></span><span class="longp__lbl">Hold me</span></div></div>
+          <div class="ix-card__foot"><b>Long Press</b><span>hold to trigger</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Lightbox">
+          <div class="ix-card__stage"><div class="lb"><div class="lb__thumb" data-ix-lb style="background:linear-gradient(135deg,#222,#777)"></div></div><div class="lb-scrim"></div><div class="lb__big"></div></div>
+          <div class="ix-card__foot"><b>Lightbox</b><span>tap to zoom</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Text Reveal">
+          <div class="ix-card__stage col"><div class="reveal-t" id="rv1" data-text="Small things, finished."></div><button class="btn btn--ghost btn--sm" data-ix-reveal="rv1">Replay</button></div>
+          <div class="ix-card__foot"><b>Text Reveal</b><span>words rise in sequence</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Logo Marquee">
+          <div class="ix-card__stage"><div class="marq"><div class="marq__t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l9 16H3z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l9 16H3z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg></div></div></div>
+          <div class="ix-card__foot"><b>Logo Marquee</b><span>seamless · hover to pause</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Blur-up Image">
+          <div class="ix-card__stage"><div class="blur"><div class="blur__img" style="background:linear-gradient(135deg,#1a1a1a,#666,#ddd)"></div><div class="blur__spin"><span class="spinner"></span></div></div></div>
+          <div class="ix-card__foot"><b>Blur-up Image</b><span>tap to reload — blur to sharp</span></div>
+        </article>
+
+        <article class="ix-card" data-filter data-name="Show More">
+          <div class="ix-card__stage start"><div class="showmore"><div class="showmore__txt">Software feels cheap in the half-second after a click. The fade a beat too slow. The spinner outliving the request. The row that jumps as it loads. Aura argues the behaviour out to the frame, so the style is all that's left for you to decide.</div><button><span>Show more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button></div></div>
+          <div class="ix-card__foot"><b>Show More</b><span>clamp expands smoothly</span></div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer class="foot">
+  <div class="container">
+    <div class="foot__inner">
+      <div style="max-width:280px"><a href="index.html" class="brand" style="margin-bottom:12px"><span class="mark">A</span>Aura</a><p style="color:var(--text-2);font-size:13.5px">63 micro-interactions, rebuilt in black &amp; white with motion and sound. Inspired by <a href="https://www.interior.dev" style="text-decoration:underline">interior.dev</a> — Aura's own code and styles.</p></div>
+      <div class="foot__cols">
+        <div><h5>Library</h5><a href="components.html">Components</a><a href="icons.html">Icons</a><a href="gradients.html">Gradients</a><a href="foundations.html">Foundations</a></div>
+        <div><h5>Resources</h5><a href="https://github.com/shendrev18-cmd/Aura-Design-System">GitHub</a><a href="index.html">Home</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot__bar"><span>© 2026 Aura — MIT licensed.</span><span>Built with Inter · black &amp; white · with sound</span></div>
+</footer>
+
+<div class="modal__scrim" id="ixModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Confirm">
+    <h3>Publish changes?</h3>
+    <p>This makes your edits live for everyone. You can roll back any time.</p>
+    <div class="row"><button class="btn btn--secondary" data-modal-close>Cancel</button><button class="btn btn--primary" data-modal-close>Publish</button></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 6"/></svg><span id="toastTxt">Done</span></div>
+
+<script src="js/aura.js" defer></script>
+<script src="js/interactions.js" defer></script>
+</body>
+</html>
