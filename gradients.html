@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gradients — Aura</title>
+<meta name="description" content="A set of soft, tasteful gradients for Aura — monochrome and muted-accent, each with copy-ready CSS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/aura.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav__bar">
+    <a href="index.html" class="brand"><span class="mark">A</span>Aura</a>
+    <div class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="components.html">Components</a>
+      <a href="gradients.html" class="active">Gradients</a>
+      <a href="foundations.html">Foundations</a>
+    </div>
+    <div class="nav__spacer"></div>
+    <div class="nav__right">
+      <button class="tt" data-theme-toggle aria-label="Toggle theme" title="Toggle light / dark">
+        <svg class="sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a href="https://github.com/shendrev18-cmd/Aura-Design-System" class="btn btn--primary btn--sm">GitHub</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-head"><div class="dots"></div>
+  <span class="eyebrow"><span class="dot"></span>Backgrounds</span>
+  <h1>Gradients</h1>
+  <p>Soft, restrained gradients — neutral greys and muted accents. Hover any swatch and copy the CSS.</p>
+</div>
+
+<div class="container">
+  <section class="section" style="padding-top:36px">
+    <div class="grad-grid" id="grads"></div>
+  </section>
+</div>
+
+<footer class="foot">
+  <div class="container">
+    <div class="foot__inner">
+      <div style="max-width:260px"><a href="index.html" class="brand" style="margin-bottom:12px"><span class="mark">A</span>Aura</a><p style="color:var(--text-2);font-size:13.5px">A soft, friendly design system.</p></div>
+      <div class="foot__cols">
+        <div><h5>Pages</h5><a href="index.html">Home</a><a href="components.html">Components</a><a href="foundations.html">Foundations</a></div>
+        <div><h5>Resources</h5><a href="https://github.com/shendrev18-cmd/Aura-Design-System">GitHub</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot__bar"><span>© 2026 Aura — MIT licensed.</span><span>Built with Inter · soft UI</span></div>
+</footer>
+
+<div class="toast" id="toast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 6"/></svg><span id="toastTxt">Done</span></div>
+
+<script>
+/* build gradient gallery */
+(function(){
+  const grads=[
+    ["Graphite","linear-gradient(135deg,#1a1a1c,#3a3a3e)"],
+    ["Slate","linear-gradient(135deg,#2b2b30,#6a6c70)"],
+    ["Steel","linear-gradient(135deg,#6a6c70,#b8babf)"],
+    ["Fog","linear-gradient(135deg,#f1f1ef,#d6d6d2)"],
+    ["Paper","linear-gradient(180deg,#ffffff,#ececea)"],
+    ["Coral dusk","linear-gradient(135deg,#d9694d,#e4bd59)"],
+    ["Blush","linear-gradient(135deg,#d9694d,#f0c4b8)"],
+    ["Meadow","linear-gradient(135deg,#5cb27a,#aedcae)"],
+    ["Sky","linear-gradient(135deg,#5b8def,#9cc0f7)"],
+    ["Amber","linear-gradient(135deg,#e4bd59,#f2dca0)"],
+    ["Twilight","linear-gradient(135deg,#17181a,#4a3f6b)"],
+    ["Mono mesh","radial-gradient(120% 120% at 20% 10%,#2b2b30,transparent),radial-gradient(120% 120% at 90% 80%,#53555b,#17181a)"]
+  ];
+  const el=document.getElementById('grads');
+  el.innerHTML=grads.map(([name,css])=>`
+    <div class="grad">
+      <div class="sw" style="background:${css}"></div>
+      <div class="meta"><b>${name}</b>
+        <button class="cp" data-copy="background: ${css};"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>CSS</button>
+      </div>
+    </div>`).join('');
+})();
+</script>
+<script src="js/aura.js" defer></script>
+</body>
+</html>
