@@ -1,8 +1,22 @@
 # Aura
 
-**A soft, friendly design system.** Rounded surfaces, gentle shadows, calm neutral canvases, and just enough colour — muted accents used sparingly, never as chrome. Every component is live, accessible, and one click from your clipboard.
+**A black & white component library.** Just `#000` and `#fff` with a neutral grey scale — no hues, no gradients-of-colour, no decoration. Soft shapes and gentle shadows carry the warmth instead. Every component is live, accessible, and one click from your clipboard.
 
 Aura ships as plain HTML, CSS, and a single JavaScript file. No build step. No framework. No dependencies. Inter throughout.
+
+## Pages
+
+A focused homepage plus a shared **library shell** (persistent sidebar + search) across the element categories:
+
+| Page | What's there |
+|------|--------------|
+| `index.html` | Homepage — hero and a small set of live demos, with links into the library |
+| `components.html` | The full component collection, each in a **Preview / Code** viewer with copy |
+| `icons.html` | The 24px line-icon set — click any icon to copy its SVG |
+| `gradients.html` | Monochrome gradients (black / white / grey) with copy-ready CSS |
+| `foundations.html` | Tokens — colour scale, shadows, radii, spacing, type |
+
+The navbar links every page and highlights the current one; on mobile it collapses into a menu, and the library sidebar becomes a scrollable row.
 
 ## Preview
 
@@ -12,8 +26,6 @@ Open `index.html` in a browser, or serve the folder:
 python3 -m http.server 8000
 # then visit http://localhost:8000
 ```
-
-The site is the documentation: a bento-style showcase up top, then the full component library — browse by category in the sidebar, and toggle light/dark in the top bar.
 
 ## Install
 
@@ -35,26 +47,21 @@ Aura is driven entirely by CSS custom properties. Light and dark are the **same 
 
 ```css
 /* light (default) */
---bg:#f1f1ef; --card:#fff; --inset:#f0f0ee;
---text:#17181a; --text-2:#6a6c70;
---accent:#17181a; --accent-ink:#fff;        /* primary pill */
+--bg:#fff; --card:#fff; --inset:#f3f3f3;
+--text:#000; --text-2:#595959;
+--accent:#000; --accent-ink:#fff;        /* primary pill */
 
 /* dark */
---bg:#0e0e0f; --card:#1a1a1c; --inset:#141416;
---text:#f4f4f5; --text-2:#a2a3a8;
---accent:#f4f4f5; --accent-ink:#141416;
-
-/* muted accents, used sparingly */
---a-green:#5cb27a; --a-blue:#5b8def; --a-coral:#d9694d; --a-amber:#e4bd59;
+--bg:#000; --card:#111; --inset:#0b0b0b;
+--text:#fff; --text-2:#a0a0a0;
+--accent:#fff; --accent-ink:#000;
 ```
 
-Any element with `[data-theme-toggle]` flips the theme on click.
+There are no colour accents — state (a switch, a progress bar, a rating) renders in the ink `--accent`, so the whole system stays black & white. Any element with `[data-theme-toggle]` flips the theme on click.
 
 ## What's inside
 
-**Bento showcase** — a live grid of product widgets built entirely from Aura + CSS/SVG: thermostat dial, delivery tracker, product card, split-bill, savings chart, upload progress, OTP input, star rating, flight card, language card, and an audio waveform.
-
-**Component library**
+Each demo sits in a **Preview / Code** viewer: see it live, flip to Code, hit Copy. The sidebar search filters by name (⌘K).
 
 | Group | Components |
 |------|------------|
@@ -65,12 +72,16 @@ Any element with `[data-theme-toggle]` flips the theme on click.
 | **Overlays** | Modal dialog |
 | **Data display** | Card, Stat, Avatar, List, Table, Accordion |
 
-Interactive behavior (tabs, switches, accordion, dropdown, modal, toast, copy, dial, waveform, stars, OTP) is wired automatically from `data-*` attributes — no per-component JavaScript to write.
+Interactive behavior (tabs, switches, accordion, dropdown, modal, toast, copy, Preview/Code viewer, star rating, OTP) is wired automatically from `data-*` attributes — no per-component JavaScript to write.
+
+## References
+
+Homepage layout takes cues from [bencho.dev](https://bencho.dev); the library's browse-and-organise model from [affectui.com](https://www.affectui.com). No code or assets from either site are used — only Aura's own components and styles.
 
 ## Principles
 
-1. **Soft, not loud.** Rounded corners, gentle shadows, generous whitespace.
-2. **Neutral base, sparing colour.** The chrome stays calm; muted accents mark state (a green switch, a blue bar), never decorate.
+1. **Black & white only.** `#000`, `#fff`, and neutral greys. No hues.
+2. **Soft, not loud.** Rounded corners, gentle shadows, generous whitespace do the work colour usually does.
 3. **Type and space rank things.** Weight and whitespace create hierarchy.
 4. **Accessible by default.** Roles, `aria-*` state, focus rings, and keyboard paths are built in.
 
@@ -78,16 +89,16 @@ Interactive behavior (tabs, switches, accordion, dropdown, modal, toast, copy, d
 
 ```
 aura-design-system/
-├── index.html      # the showcase + component library
-├── css/aura.css    # tokens + every component + bento widgets
-├── js/aura.js      # interactions
+├── index.html         # homepage — hero + a few live demos
+├── components.html    # full component library (Preview / Code)
+├── icons.html         # line-icon set
+├── gradients.html     # monochrome gradients
+├── foundations.html   # tokens
+├── css/aura.css       # tokens + every component + layout
+├── js/aura.js         # interactions
 ├── README.md
 └── LICENSE
 ```
-
-## Note on imagery
-
-The product shot (enamel kettle) and the avatars in the bento showcase are lightweight CSS/SVG and emoji stand-ins. They're intended to be swapped for rendered 3D art (e.g. generated with a 3D tool) without touching layout.
 
 ## License
 

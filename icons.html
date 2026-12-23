@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Icons — Aura</title>
+<meta name="description" content="Aura's line-icon set — a consistent 24px stroke family. Click any icon to copy its SVG.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/aura.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav__bar">
+    <a href="index.html" class="brand"><span class="mark">A</span>Aura</a>
+    <div class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="components.html">Components</a>
+      <a href="icons.html" class="active">Icons</a>
+      <a href="gradients.html">Gradients</a>
+      <a href="foundations.html">Foundations</a>
+    </div>
+    <div class="nav__spacer"></div>
+    <div class="nav__right">
+      <button class="tt" data-theme-toggle aria-label="Toggle theme" title="Toggle light / dark">
+        <svg class="sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a href="https://github.com/shendrev18-cmd/Aura-Design-System" class="btn btn--primary btn--sm">GitHub</a>
+      <button class="burger" id="burger" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+  <div class="nav__menu">
+    <a href="index.html">Home</a>
+    <a href="components.html">Components</a>
+    <a href="icons.html" class="active">Icons</a>
+    <a href="gradients.html">Gradients</a>
+    <a href="foundations.html">Foundations</a>
+    <a href="https://github.com/shendrev18-cmd/Aura-Design-System">GitHub</a>
+  </div>
+</nav>
+
+<div class="shell">
+  <aside class="lib-nav">
+    <label class="lib-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><input id="libSearch" type="search" placeholder="Search icons…" aria-label="Search icons"><kbd>⌘K</kbd></label>
+    <div class="lib-group">
+      <h5>Library</h5>
+      <a href="components.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Components</a>
+      <a href="icons.html" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 6.8L21 9l-5.2 4.3L17.5 21 12 16.9 6.5 21l1.7-7.7L3 9l6.6-.2z"/></svg>Icons</a>
+      <a href="gradients.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18"/></svg>Gradients</a>
+      <a href="foundations.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Foundations</a>
+    </div>
+  </aside>
+
+  <main class="lib-main">
+    <div class="page-head" style="text-align:left;padding:8px 0 24px">
+      <h1 style="font-size:clamp(30px,4.6vw,44px)">Icons</h1>
+      <p style="margin:0">One stroke family, 24×24, <code>currentColor</code>. Click any icon to copy its SVG.</p>
+    </div>
+    <section class="v-sec" id="all">
+      <div class="icons" id="iconGrid"></div>
+      <div class="v-empty" id="libEmpty">No icons match that search.</div>
+    </section>
+  </main>
+</div>
+
+<footer class="foot">
+  <div class="container">
+    <div class="foot__inner">
+      <div style="max-width:260px"><a href="index.html" class="brand" style="margin-bottom:12px"><span class="mark">A</span>Aura</a><p style="color:var(--text-2);font-size:13.5px">A monochrome design system.</p></div>
+      <div class="foot__cols">
+        <div><h5>Library</h5><a href="components.html">Components</a><a href="gradients.html">Gradients</a><a href="foundations.html">Foundations</a></div>
+        <div><h5>Resources</h5><a href="https://github.com/shendrev18-cmd/Aura-Design-System">GitHub</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot__bar"><span>© 2026 Aura — MIT licensed.</span><span>Built with Inter · black &amp; white</span></div>
+</footer>
+
+<div class="toast" id="toast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 6"/></svg><span id="toastTxt">Done</span></div>
+
+<script>
+(function(){
+  var P = {
+    'search':'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/>',
+    'plus':'<path d="M12 5v14M5 12h14"/>',
+    'check':'<path d="M5 12l5 5L20 6"/>',
+    'close':'<path d="M18 6L6 18M6 6l12 12"/>',
+    'chevron-down':'<path d="M6 9l6 6 6-6"/>',
+    'chevron-right':'<path d="M9 18l6-6-6-6"/>',
+    'arrow-right':'<path d="M5 12h14M13 6l6 6-6 6"/>',
+    'edit':'<path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+    'copy':'<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>',
+    'trash':'<path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/>',
+    'heart':'<path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/>',
+    'star':'<path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/>',
+    'bell':'<path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/>',
+    'user':'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+    'settings':'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 0 1-4 0v-.1A1.6 1.6 0 0 0 6.6 19l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0-1.1-2.7H2a2 2 0 0 1 0-4h.1A1.6 1.6 0 0 0 3.2 6.6l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H8a1.6 1.6 0 0 0 1-1.5V2a2 2 0 0 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V8a1.6 1.6 0 0 0 1.5 1H22a2 2 0 0 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/>',
+    'home':'<path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/>',
+    'calendar':'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+    'clock':'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    'mail':'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+    'lock':'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+    'download':'<path d="M12 3v12M7 10l5 5 5-5M5 21h14"/>',
+    'upload':'<path d="M12 21V9M7 14l5-5 5 5M5 3h14"/>',
+    'eye':'<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>',
+    'code':'<path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/>',
+    'grid':'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
+    'image':'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/>',
+    'play':'<path d="M6 4l14 8-14 8z"/>',
+    'pause':'<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>',
+    'filter':'<path d="M3 5h18l-7 8v6l-4 2v-8z"/>',
+    'link':'<path d="M9 15l6-6M10 6l1-1a4 4 0 0 1 6 6l-1 1M14 18l-1 1a4 4 0 0 1-6-6l1-1"/>',
+    'external':'<path d="M14 4h6v6M20 4l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/>',
+    'menu':'<path d="M3 6h18M3 12h18M3 18h18"/>',
+    'sun':'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+    'moon':'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
+    'info':'<circle cx="12" cy="12" r="10"/><path d="M12 16v-5M12 8h.01"/>',
+    'bookmark':'<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1z"/>'
+  };
+  function svg(inner){ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+inner+'</svg>'; }
+  var grid=document.getElementById('iconGrid');
+  grid.innerHTML=Object.keys(P).map(function(name){
+    var s=svg(P[name]);
+    return '<button class="icon-cell" data-filter data-name="'+name+'" data-copy=\''+s+'\'>'+s+'<span>'+name+'</span></button>';
+  }).join('');
+})();
+</script>
+<script src="js/aura.js" defer></script>
+</body>
+</html>

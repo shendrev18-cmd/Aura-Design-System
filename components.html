@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Components — Aura</title>
-<meta name="description" content="The full Aura component collection: buttons, forms, navigation, feedback, overlays and data display. Interactive, copy-paste, light and dark.">
+<meta name="description" content="Browse the full Aura component library — each demo live, with a Preview/Code toggle and one-click copy. Black & white, light and dark.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,13 +12,13 @@
 </head>
 <body>
 
-<!-- NAV -->
-<nav class="nav">
+<nav class="nav" id="nav">
   <div class="nav__bar">
     <a href="index.html" class="brand"><span class="mark">A</span>Aura</a>
     <div class="nav__links">
       <a href="index.html">Home</a>
       <a href="components.html" class="active">Components</a>
+      <a href="icons.html">Icons</a>
       <a href="gradients.html">Gradients</a>
       <a href="foundations.html">Foundations</a>
     </div>
@@ -29,277 +29,330 @@
         <svg class="moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       </button>
       <a href="https://github.com/shendrev18-cmd/Aura-Design-System" class="btn btn--primary btn--sm">GitHub</a>
+      <button class="burger" id="burger" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     </div>
+  </div>
+  <div class="nav__menu">
+    <a href="index.html">Home</a>
+    <a href="components.html" class="active">Components</a>
+    <a href="icons.html">Icons</a>
+    <a href="gradients.html">Gradients</a>
+    <a href="foundations.html">Foundations</a>
+    <a href="https://github.com/shendrev18-cmd/Aura-Design-System">GitHub</a>
   </div>
 </nav>
 
-<div class="page-head"><div class="dots"></div>
-  <span class="eyebrow"><span class="dot"></span>Component collection</span>
-  <h1>Components</h1>
-  <p>Interactive, accessible, copy-paste. Browse by category in the sidebar; toggle the theme any time.</p>
-</div>
+<div class="shell">
+  <!-- SIDEBAR -->
+  <aside class="lib-nav">
+    <label class="lib-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><input id="libSearch" type="search" placeholder="Search…" aria-label="Search components"><kbd>⌘K</kbd></label>
+    <div class="lib-group">
+      <h5>Library</h5>
+      <a href="components.html" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Components</a>
+      <a href="icons.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 6.8L21 9l-5.2 4.3L17.5 21 12 16.9 6.5 21l1.7-7.7L3 9l6.6-.2z"/></svg>Icons</a>
+      <a href="gradients.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18"/></svg>Gradients</a>
+      <a href="foundations.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Foundations</a>
+    </div>
+    <div class="lib-group onpage">
+      <h5>On this page</h5>
+      <a href="#actions">Actions</a>
+      <a href="#forms">Forms</a>
+      <a href="#navigation">Navigation</a>
+      <a href="#feedback">Feedback</a>
+      <a href="#overlays">Overlays</a>
+      <a href="#data">Data display</a>
+    </div>
+  </aside>
 
-<div class="container">
-  <section class="section" style="padding-top:40px">
-    <div class="browse">
-      <aside class="browse__nav" id="sidebar">
-        <div class="g"><h4>Actions</h4><a href="#c-actions">Button</a><a href="#c-actions">Button group</a></div>
-        <div class="g"><h4>Forms</h4><a href="#c-forms">Text field</a><a href="#c-forms">Select &amp; search</a><a href="#c-forms">Checkbox &amp; radio</a><a href="#c-forms">Switch</a></div>
-        <div class="g"><h4>Navigation</h4><a href="#c-nav">Tabs</a><a href="#c-nav">Segmented</a><a href="#c-nav">Breadcrumb</a><a href="#c-nav">Menu</a></div>
-        <div class="g"><h4>Feedback</h4><a href="#c-feedback">Badge</a><a href="#c-feedback">Alert</a><a href="#c-feedback">Toast</a><a href="#c-feedback">Tooltip</a></div>
-        <div class="g"><h4>Overlays</h4><a href="#c-overlays">Modal</a></div>
-        <div class="g"><h4>Data</h4><a href="#c-data">Card &amp; stat</a><a href="#c-data">List &amp; table</a><a href="#c-data">Accordion</a></div>
-      </aside>
+  <!-- MAIN -->
+  <main class="lib-main">
+    <div class="page-head" style="text-align:left;padding:8px 0 24px">
+      <h1 style="font-size:clamp(30px,4.6vw,44px)">Components</h1>
+      <p style="margin:0">Every piece is live. Flip to <b>Code</b> and hit <b>Copy</b>. Works in light and dark.</p>
+    </div>
 
-      <div>
-        <!-- ACTIONS -->
-        <div class="cat" id="c-actions">
-          <div class="cat__head"><h3>Actions</h3><p>Pill buttons with a soft press. One primary per view.</p></div>
-          <div class="cat__grid">
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Button</h4><span class="cap">primary · secondary · ghost</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview">
-                <button class="btn btn--primary">Primary</button><button class="btn btn--secondary">Secondary</button><button class="btn btn--ghost">Ghost</button><button class="btn btn--secondary" data-loading-btn>Save</button>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;button class="btn btn--primary"&gt;Primary&lt;/button&gt;
+    <div class="v-empty" id="libEmpty">No components match that search.</div>
+
+    <!-- ACTIONS -->
+    <section class="v-sec" id="actions">
+      <div class="v-sec__head"><h2>Actions</h2><p>Pill buttons with a soft press. One primary per view.</p></div>
+      <div class="v-grid">
+
+        <article class="viewer" data-viewer data-filter data-name="Button">
+          <div class="viewer__bar"><span class="viewer__name">Button</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><button class="btn btn--primary">Primary</button><button class="btn btn--secondary">Secondary</button><button class="btn btn--ghost">Ghost</button><button class="btn btn--secondary" data-loading-btn>Save</button></div>
+          <div class="viewer__code"><pre><code>&lt;button class="btn btn--primary"&gt;Primary&lt;/button&gt;
 &lt;button class="btn btn--secondary"&gt;Secondary&lt;/button&gt;
 &lt;button class="btn btn--ghost"&gt;Ghost&lt;/button&gt;
 &lt;button class="btn btn--secondary" data-loading-btn&gt;Save&lt;/button&gt;</code></pre></div>
-            </article>
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Button group</h4><span class="cap">toolbar · icon</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview">
-                <div class="btn-group" data-btngroup><button aria-pressed="true" style="font-weight:700">B</button><button aria-pressed="false" style="font-style:italic">I</button><button aria-pressed="false" style="text-decoration:underline">U</button></div>
-                <button class="btn btn--secondary btn--icon" aria-label="Add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;div class="btn-group" data-btngroup&gt;
-  &lt;button aria-pressed="true"&gt;B&lt;/button&gt;&lt;button aria-pressed="false"&gt;I&lt;/button&gt;
-&lt;/div&gt;</code></pre></div>
-            </article>
-          </div>
-        </div>
+        </article>
 
-        <!-- FORMS -->
-        <div class="cat" id="c-forms">
-          <div class="cat__head"><h3>Forms</h3><p>Inset fields with a calm focus ring. Green switches.</p></div>
-          <div class="cat__grid">
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Text field</h4><span class="cap">label · input · textarea</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview col">
-                <div class="field"><label for="f1">Email</label><input class="input" id="f1" type="email" placeholder="you@example.com"></div>
-                <div class="field"><label for="f2">Message</label><textarea class="input" id="f2" placeholder="Write something…"></textarea></div>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;div class="field"&gt;
+        <article class="viewer" data-viewer data-filter data-name="Button group">
+          <div class="viewer__bar"><span class="viewer__name">Button group</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="btn-group" data-btngroup><button aria-pressed="true" style="font-weight:700">B</button><button aria-pressed="false" style="font-style:italic">I</button><button aria-pressed="false" style="text-decoration:underline">U</button></div><button class="btn btn--secondary btn--icon" aria-label="Add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button></div>
+          <div class="viewer__code"><pre><code>&lt;div class="btn-group" data-btngroup&gt;
+  &lt;button aria-pressed="true"&gt;B&lt;/button&gt;
+  &lt;button aria-pressed="false"&gt;I&lt;/button&gt;
+  &lt;button aria-pressed="false"&gt;U&lt;/button&gt;
+&lt;/div&gt;</code></pre></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FORMS -->
+    <section class="v-sec" id="forms">
+      <div class="v-sec__head"><h2>Forms</h2><p>Inset fields with a calm focus ring. Ink switches.</p></div>
+      <div class="v-grid">
+
+        <article class="viewer" data-viewer data-filter data-name="Text field input textarea">
+          <div class="viewer__bar"><span class="viewer__name">Text field</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="field"><label for="f1">Email</label><input class="input" id="f1" type="email" placeholder="you@example.com"></div><div class="field"><label for="f2">Message</label><textarea class="input" id="f2" placeholder="Write something…"></textarea></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="field"&gt;
   &lt;label for="email"&gt;Email&lt;/label&gt;
   &lt;input class="input" id="email" type="email" placeholder="you@example.com"&gt;
 &lt;/div&gt;</code></pre></div>
-            </article>
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Select &amp; search</h4><span class="cap">native select · search</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview col">
-                <div class="select-wrap"><select class="input"><option>Everyone</option><option>Admins</option><option>Guests</option></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
-                <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><input class="input" type="search" placeholder="Search…"></div>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;div class="select-wrap"&gt;&lt;select class="input"&gt;…&lt;/select&gt;&lt;svg…&gt;&lt;/div&gt;
-&lt;div class="search"&gt;&lt;svg…&gt;&lt;input class="input" type="search"&gt;&lt;/div&gt;</code></pre></div>
-            </article>
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Checkbox &amp; radio</h4><span class="cap">keyboard accessible</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview col" style="align-items:flex-start;gap:14px">
-                <div class="opt" role="checkbox" aria-checked="true"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg></span> Subscribe to updates</div>
-                <div data-radio-group style="display:flex;flex-direction:column;gap:12px">
-                  <div class="opt opt--radio" role="radio" aria-checked="true"><span class="mark"></span> Monthly</div>
-                  <div class="opt opt--radio" role="radio" aria-checked="false"><span class="mark"></span> Yearly</div>
-                </div>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;div class="opt" role="checkbox" aria-checked="true"&gt;&lt;span class="mark"&gt;&lt;svg…&gt;&lt;/span&gt; Subscribe&lt;/div&gt;
-&lt;div data-radio-group&gt;&lt;div class="opt opt--radio" role="radio" aria-checked="true"&gt;…&lt;/div&gt;&lt;/div&gt;</code></pre></div>
-            </article>
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Switch</h4><span class="cap">role=switch</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview col" style="align-items:flex-start;gap:14px">
-                <div class="switch-row"><button class="switch" role="switch" aria-checked="true"></button> Enable notifications</div>
-                <div class="switch-row"><button class="switch" role="switch" aria-checked="false"></button> Public profile</div>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;div class="switch-row"&gt;&lt;button class="switch" role="switch" aria-checked="true"&gt;&lt;/button&gt; Enable&lt;/div&gt;</code></pre></div>
-            </article>
-          </div>
-        </div>
+        </article>
 
-        <!-- NAVIGATION -->
-        <div class="cat" id="c-nav">
-          <div class="cat__head"><h3>Navigation</h3><p>Pill tabs and segments slide; the content never jumps.</p></div>
-          <div class="cat__grid">
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Tabs</h4><span class="cap">sliding pill</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview">
-                <div class="tabs" data-tabs>
-                  <div class="tabs__list"><button aria-selected="true">Overview</button><button>Members</button><button>Billing</button><span class="tabs__ink"></span></div>
-                  <div class="tabs__panel">Usage, activity, and recent changes in one place.</div>
-                  <div class="tabs__panel" hidden>Invite teammates and manage their roles.</div>
-                  <div class="tabs__panel" hidden>Plan, invoices, and payment method.</div>
-                </div>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;div class="tabs" data-tabs&gt;
-  &lt;div class="tabs__list"&gt;&lt;button aria-selected="true"&gt;Overview&lt;/button&gt;…&lt;span class="tabs__ink"&gt;&lt;/span&gt;&lt;/div&gt;
-  &lt;div class="tabs__panel"&gt;…&lt;/div&gt;
+        <article class="viewer" data-viewer data-filter data-name="Select search">
+          <div class="viewer__bar"><span class="viewer__name">Select &amp; search</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="select-wrap"><select class="input"><option>Everyone</option><option>Admins</option><option>Guests</option></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div><div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><input class="input" type="search" placeholder="Search…"></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="select-wrap"&gt;
+  &lt;select class="input"&gt;&lt;option&gt;Everyone&lt;/option&gt;…&lt;/select&gt;
+&lt;/div&gt;
+&lt;div class="search"&gt;&lt;input class="input" type="search"&gt;&lt;/div&gt;</code></pre></div>
+        </article>
+
+        <article class="viewer" data-viewer data-filter data-name="Checkbox radio">
+          <div class="viewer__bar"><span class="viewer__name">Checkbox &amp; radio</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col start" style="padding-left:40px"><div class="opt" role="checkbox" aria-checked="true"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg></span> Subscribe to updates</div><div data-radio-group style="display:flex;flex-direction:column;gap:12px"><div class="opt opt--radio" role="radio" aria-checked="true"><span class="mark"></span> Monthly</div><div class="opt opt--radio" role="radio" aria-checked="false"><span class="mark"></span> Yearly</div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="opt" role="checkbox" aria-checked="true"&gt;
+  &lt;span class="mark"&gt;&lt;svg…&gt;&lt;/span&gt; Subscribe
+&lt;/div&gt;
+&lt;div data-radio-group&gt;
+  &lt;div class="opt opt--radio" role="radio" aria-checked="true"&gt;…&lt;/div&gt;
 &lt;/div&gt;</code></pre></div>
-            </article>
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Segmented &amp; pagination</h4><span class="cap">single select · pages</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview col" style="gap:18px">
-                <div class="seg" data-seg><span class="seg__pill"></span><button aria-selected="true">Day</button><button>Week</button><button>Month</button></div>
-                <div class="pager" data-pager><button disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button><button data-page aria-current="true">1</button><button data-page>2</button><button data-page>3</button><button aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button></div>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;div class="seg" data-seg&gt;&lt;span class="seg__pill"&gt;&lt;/span&gt;&lt;button aria-selected="true"&gt;Day&lt;/button&gt;…&lt;/div&gt;
-&lt;div class="pager" data-pager&gt;&lt;button data-page aria-current="true"&gt;1&lt;/button&gt;…&lt;/div&gt;</code></pre></div>
-            </article>
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Breadcrumb</h4><span class="cap">trail</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview"><nav class="crumb"><a href="#c-nav">Home</a><span class="sep">/</span><a href="#c-nav">Projects</a><span class="sep">/</span><span aria-current="page">Aura</span></nav></div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;nav class="crumb"&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;span class="sep"&gt;/&lt;/span&gt;&lt;span aria-current="page"&gt;Aura&lt;/span&gt;&lt;/nav&gt;</code></pre></div>
-            </article>
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Dropdown menu</h4><span class="cap">click-away · Esc</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview">
-                <div class="menu" data-menu>
-                  <button class="btn btn--secondary" data-menu-trigger>Options <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
-                  <div class="menu__panel">
-                    <a href="#c-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Edit</a>
-                    <a href="#c-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Duplicate</a>
-                    <div class="menu__sep"></div>
-                    <a href="#c-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Delete</a>
-                  </div>
-                </div>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;div class="menu" data-menu&gt;&lt;button class="btn btn--secondary" data-menu-trigger&gt;Options&lt;/button&gt;&lt;div class="menu__panel"&gt;…&lt;/div&gt;&lt;/div&gt;</code></pre></div>
-            </article>
-          </div>
-        </div>
+        </article>
 
-        <!-- FEEDBACK -->
-        <div class="cat" id="c-feedback">
-          <div class="cat__head"><h3>Feedback</h3><p>Status in soft shapes — a green badge, a quiet toast, a calm bar.</p></div>
-          <div class="cat__grid">
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Badge</h4><span class="cap">solid · soft · dot</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview"><span class="badge badge--solid">New</span><span class="badge badge--green"><span class="dot"></span>Live</span><span class="badge">Draft</span><span class="badge">Pro</span></div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;span class="badge badge--solid"&gt;New&lt;/span&gt;
-&lt;span class="badge badge--green"&gt;&lt;span class="dot"&gt;&lt;/span&gt;Live&lt;/span&gt;</code></pre></div>
-            </article>
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Alert</h4><span class="cap">dismissible</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview"><div class="alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg><div class="body"><strong>Heads up</strong><span>Your trial ends in 3 days.</span></div><svg class="x" data-alert-close viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></div></div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;div class="alert"&gt;&lt;svg…&gt;&lt;div class="body"&gt;&lt;strong&gt;Heads up&lt;/strong&gt;&lt;span&gt;…&lt;/span&gt;&lt;/div&gt;&lt;svg class="x" data-alert-close…&gt;&lt;/div&gt;</code></pre></div>
-            </article>
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Toast &amp; progress</h4><span class="cap">transient · determinate</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview col" style="gap:18px">
-                <button class="btn btn--secondary" data-toast="Saved to your library">Show toast</button>
-                <div class="progress"><div class="progress__bar" style="width:62%"></div></div>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;button class="btn btn--secondary" data-toast="Saved"&gt;Show toast&lt;/button&gt;
-&lt;div class="progress"&gt;&lt;div class="progress__bar" style="width:62%"&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
-            </article>
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Tooltip &amp; skeleton</h4><span class="cap">hint · loading</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview" style="gap:26px">
-                <span class="tip"><button class="btn btn--secondary">Hover me</button><span class="tip__bubble">A quiet hint</span></span>
-                <div style="display:flex;flex-direction:column;gap:9px;width:170px"><div class="skeleton" style="height:12px;width:80%"></div><div class="skeleton" style="height:12px;width:100%"></div><div class="skeleton" style="height:12px;width:60%"></div></div>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;span class="tip"&gt;&lt;button class="btn btn--secondary"&gt;Hover me&lt;/button&gt;&lt;span class="tip__bubble"&gt;A quiet hint&lt;/span&gt;&lt;/span&gt;</code></pre></div>
-            </article>
+        <article class="viewer" data-viewer data-filter data-name="Switch toggle">
+          <div class="viewer__bar"><span class="viewer__name">Switch</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
           </div>
-        </div>
-
-        <!-- OVERLAYS -->
-        <div class="cat" id="c-overlays">
-          <div class="cat__head"><h3>Overlays</h3><p>Dim the page, focus the task. Scrim or Escape to leave.</p></div>
-          <div class="cat__grid">
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Modal dialog</h4><span class="cap">scrim · Esc</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview"><button class="btn btn--primary" data-modal-open="demoModal">Open dialog</button></div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;button class="btn btn--primary" data-modal-open="demoModal"&gt;Open dialog&lt;/button&gt;
-&lt;div class="modal__scrim" id="demoModal"&gt;&lt;div class="modal"&gt;…&lt;/div&gt;&lt;/div&gt;</code></pre></div>
-            </article>
-          </div>
-        </div>
-
-        <!-- DATA -->
-        <div class="cat" id="c-data">
-          <div class="cat__head"><h3>Data display</h3><p>Soft surfaces for content. Shadow lifts; whitespace breathes.</p></div>
-          <div class="cat__grid">
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Card &amp; stat</h4><span class="cap">surface · metric</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview" style="align-items:stretch">
-                <div class="card"><div class="card__media"></div><h3>Project Aura</h3><p>A soft system that stays out of the way.</p><div class="foot"><span class="badge badge--green"><span class="dot"></span>Active</span><button class="btn btn--secondary btn--sm">Open</button></div></div>
-                <div style="display:flex;flex-direction:column;gap:14px"><div class="stat"><div class="k">Monthly active</div><div class="v">24.8k</div><div class="d">+12% vs last month</div></div><div class="stat"><div class="k">Uptime</div><div class="v">99.98%</div><div class="d">30-day rolling</div></div></div>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;div class="card"&gt;&lt;div class="card__media"&gt;&lt;/div&gt;&lt;h3&gt;Project Aura&lt;/h3&gt;…&lt;/div&gt;
-&lt;div class="stat"&gt;&lt;div class="k"&gt;Monthly active&lt;/div&gt;&lt;div class="v"&gt;24.8k&lt;/div&gt;&lt;/div&gt;</code></pre></div>
-            </article>
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>List &amp; table</h4><span class="cap">rows · avatars</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview" style="align-items:flex-start">
-                <div class="list"><div class="list__row"><span class="avatar" style="width:28px;height:28px;font-size:11px">AK</span> Alex Kim <span class="meta">Owner</span></div><div class="list__row"><span class="avatar" style="width:28px;height:28px;font-size:11px">MR</span> Mia Ruiz <span class="meta">Editor</span></div></div>
-                <div class="table"><table><thead><tr><th>Name</th><th>Role</th><th>Status</th></tr></thead><tbody><tr><td>Aura core</td><td>Library</td><td>Live</td></tr><tr><td>Aura icons</td><td>Assets</td><td>Beta</td></tr></tbody></table></div>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;div class="list"&gt;&lt;div class="list__row"&gt;Alex Kim &lt;span class="meta"&gt;Owner&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;div class="table"&gt;&lt;table&gt;…&lt;/table&gt;&lt;/div&gt;</code></pre></div>
-            </article>
-            <article class="comp">
-              <div class="comp__head"><div class="t"><h4>Accordion</h4><span class="cap">one panel open</span></div><div class="comp__actions"><button class="mini" data-code-toggle>Code</button><button class="mini" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div></div>
-              <div class="comp__preview">
-                <div class="acc" data-acc>
-                  <div class="acc__item open"><button class="acc__q">Is Aura free?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button><div class="acc__a"><div class="in">Yes — MIT licensed, forever.</div></div></div>
-                  <div class="acc__item"><button class="acc__q">Does it need a framework?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button><div class="acc__a"><div class="in">No. Plain HTML, CSS, and one JS file.</div></div></div>
-                </div>
-              </div>
-              <div class="comp__code"><span class="lang">html</span>
-<pre><code>&lt;div class="acc" data-acc&gt;&lt;div class="acc__item open"&gt;&lt;button class="acc__q"&gt;Is Aura free?&lt;svg…&gt;&lt;/button&gt;&lt;div class="acc__a"&gt;&lt;div class="in"&gt;Yes&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
-            </article>
-          </div>
-        </div>
+          <div class="viewer__stage col start" style="padding-left:40px"><div class="switch-row"><button class="switch" role="switch" aria-checked="true"></button> Enable notifications</div><div class="switch-row"><button class="switch" role="switch" aria-checked="false"></button> Public profile</div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="switch-row"&gt;
+  &lt;button class="switch" role="switch" aria-checked="true"&gt;&lt;/button&gt; Enable
+&lt;/div&gt;</code></pre></div>
+        </article>
 
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- NAVIGATION -->
+    <section class="v-sec" id="navigation">
+      <div class="v-sec__head"><h2>Navigation</h2><p>Pill tabs and segments slide; the content never jumps.</p></div>
+      <div class="v-grid">
+
+        <article class="viewer" data-viewer data-filter data-name="Tabs">
+          <div class="viewer__bar"><span class="viewer__name">Tabs</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="tabs" data-tabs><div class="tabs__list"><button aria-selected="true">Overview</button><button>Members</button><button>Billing</button><span class="tabs__ink"></span></div><div class="tabs__panel">Usage, activity and recent changes in one place.</div><div class="tabs__panel" hidden>Invite teammates and manage their roles.</div><div class="tabs__panel" hidden>Plan, invoices and payment method.</div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="tabs" data-tabs&gt;
+  &lt;div class="tabs__list"&gt;
+    &lt;button aria-selected="true"&gt;Overview&lt;/button&gt;…
+    &lt;span class="tabs__ink"&gt;&lt;/span&gt;
+  &lt;/div&gt;
+  &lt;div class="tabs__panel"&gt;…&lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+        </article>
+
+        <article class="viewer" data-viewer data-filter data-name="Segmented pagination">
+          <div class="viewer__bar"><span class="viewer__name">Segmented &amp; pager</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="seg" data-seg><span class="seg__pill"></span><button aria-selected="true">Day</button><button>Week</button><button>Month</button></div><div class="pager" data-pager><button disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button><button data-page aria-current="true">1</button><button data-page>2</button><button data-page>3</button><button aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="seg" data-seg&gt;&lt;span class="seg__pill"&gt;&lt;/span&gt;
+  &lt;button aria-selected="true"&gt;Day&lt;/button&gt;…&lt;/div&gt;
+&lt;div class="pager" data-pager&gt;
+  &lt;button data-page aria-current="true"&gt;1&lt;/button&gt;…&lt;/div&gt;</code></pre></div>
+        </article>
+
+        <article class="viewer" data-viewer data-filter data-name="Breadcrumb">
+          <div class="viewer__bar"><span class="viewer__name">Breadcrumb</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><nav class="crumb"><a href="#navigation">Home</a><span class="sep">/</span><a href="#navigation">Projects</a><span class="sep">/</span><span aria-current="page">Aura</span></nav></div>
+          <div class="viewer__code"><pre><code>&lt;nav class="crumb"&gt;
+  &lt;a href="#"&gt;Home&lt;/a&gt;&lt;span class="sep"&gt;/&lt;/span&gt;
+  &lt;span aria-current="page"&gt;Aura&lt;/span&gt;
+&lt;/nav&gt;</code></pre></div>
+        </article>
+
+        <article class="viewer" data-viewer data-filter data-name="Dropdown menu">
+          <div class="viewer__bar"><span class="viewer__name">Dropdown menu</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="menu" data-menu><button class="btn btn--secondary" data-menu-trigger>Options <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button><div class="menu__panel"><a href="#navigation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>Edit</a><a href="#navigation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Duplicate</a><div class="menu__sep"></div><a href="#navigation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Delete</a></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="menu" data-menu&gt;
+  &lt;button class="btn btn--secondary" data-menu-trigger&gt;Options&lt;/button&gt;
+  &lt;div class="menu__panel"&gt;&lt;a&gt;Edit&lt;/a&gt;…&lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FEEDBACK -->
+    <section class="v-sec" id="feedback">
+      <div class="v-sec__head"><h2>Feedback</h2><p>Status in soft shapes — a badge, a quiet toast, a calm bar.</p></div>
+      <div class="v-grid">
+
+        <article class="viewer" data-viewer data-filter data-name="Badge">
+          <div class="viewer__bar"><span class="viewer__name">Badge</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><span class="badge badge--solid">New</span><span class="badge badge--green"><span class="dot"></span>Live</span><span class="badge">Draft</span><span class="badge">Pro</span></div>
+          <div class="viewer__code"><pre><code>&lt;span class="badge badge--solid"&gt;New&lt;/span&gt;
+&lt;span class="badge badge--green"&gt;&lt;span class="dot"&gt;&lt;/span&gt;Live&lt;/span&gt;
+&lt;span class="badge"&gt;Draft&lt;/span&gt;</code></pre></div>
+        </article>
+
+        <article class="viewer" data-viewer data-filter data-name="Alert">
+          <div class="viewer__bar"><span class="viewer__name">Alert</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg><div class="body"><strong>Heads up</strong><span>Your trial ends in 3 days.</span></div><svg class="x" data-alert-close viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="alert"&gt;&lt;svg…&gt;
+  &lt;div class="body"&gt;&lt;strong&gt;Heads up&lt;/strong&gt;&lt;span&gt;…&lt;/span&gt;&lt;/div&gt;
+  &lt;svg class="x" data-alert-close…&gt;
+&lt;/div&gt;</code></pre></div>
+        </article>
+
+        <article class="viewer" data-viewer data-filter data-name="Toast progress">
+          <div class="viewer__bar"><span class="viewer__name">Toast &amp; progress</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><button class="btn btn--secondary" data-toast="Saved to your library">Show toast</button><div class="progress"><div class="progress__bar" style="width:62%"></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;button class="btn btn--secondary" data-toast="Saved"&gt;Show toast&lt;/button&gt;
+&lt;div class="progress"&gt;&lt;div class="progress__bar" style="width:62%"&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></div>
+        </article>
+
+        <article class="viewer" data-viewer data-filter data-name="Tooltip skeleton">
+          <div class="viewer__bar"><span class="viewer__name">Tooltip &amp; skeleton</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage" style="gap:26px"><span class="tip"><button class="btn btn--secondary">Hover me</button><span class="tip__bubble">A quiet hint</span></span><div style="display:flex;flex-direction:column;gap:9px;width:160px"><div class="skeleton" style="height:12px;width:80%"></div><div class="skeleton" style="height:12px;width:100%"></div><div class="skeleton" style="height:12px;width:60%"></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;span class="tip"&gt;&lt;button class="btn btn--secondary"&gt;Hover me&lt;/button&gt;
+  &lt;span class="tip__bubble"&gt;A quiet hint&lt;/span&gt;&lt;/span&gt;
+&lt;div class="skeleton" style="height:12px"&gt;&lt;/div&gt;</code></pre></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- OVERLAYS -->
+    <section class="v-sec" id="overlays">
+      <div class="v-sec__head"><h2>Overlays</h2><p>Dim the page, focus the task. Scrim or Escape to leave.</p></div>
+      <div class="v-grid v-grid--1">
+        <article class="viewer" data-viewer data-filter data-name="Modal dialog">
+          <div class="viewer__bar"><span class="viewer__name">Modal dialog</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><button class="btn btn--primary" data-modal-open="demoModal">Open dialog</button></div>
+          <div class="viewer__code"><pre><code>&lt;button class="btn btn--primary" data-modal-open="demoModal"&gt;Open dialog&lt;/button&gt;
+&lt;div class="modal__scrim" id="demoModal"&gt;&lt;div class="modal"&gt;…&lt;/div&gt;&lt;/div&gt;</code></pre></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- DATA -->
+    <section class="v-sec" id="data">
+      <div class="v-sec__head"><h2>Data display</h2><p>Soft surfaces for content. Shadow lifts; whitespace breathes.</p></div>
+      <div class="v-grid">
+
+        <article class="viewer" data-viewer data-filter data-name="Card stat">
+          <div class="viewer__bar"><span class="viewer__name">Card &amp; stat</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="card"><div class="card__media"></div><h3>Project Aura</h3><p>A system that stays out of the way.</p><div class="foot"><span class="badge badge--green"><span class="dot"></span>Active</span><button class="btn btn--secondary btn--sm">Open</button></div></div><div class="stat"><div class="k">Monthly active</div><div class="v">24.8k</div><div class="d">+12% vs last month</div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="card"&gt;&lt;div class="card__media"&gt;&lt;/div&gt;
+  &lt;h3&gt;Project Aura&lt;/h3&gt;…&lt;/div&gt;
+&lt;div class="stat"&gt;&lt;div class="k"&gt;Monthly active&lt;/div&gt;
+  &lt;div class="v"&gt;24.8k&lt;/div&gt;&lt;/div&gt;</code></pre></div>
+        </article>
+
+        <article class="viewer" data-viewer data-filter data-name="List table">
+          <div class="viewer__bar"><span class="viewer__name">List &amp; table</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage col"><div class="list"><div class="list__row"><span class="avatar" style="width:28px;height:28px;font-size:11px">AK</span> Alex Kim <span class="meta">Owner</span></div><div class="list__row"><span class="avatar" style="width:28px;height:28px;font-size:11px">MR</span> Mia Ruiz <span class="meta">Editor</span></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="list"&gt;
+  &lt;div class="list__row"&gt;Alex Kim &lt;span class="meta"&gt;Owner&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+        </article>
+
+        <article class="viewer" data-viewer data-filter data-name="Accordion">
+          <div class="viewer__bar"><span class="viewer__name">Accordion</span>
+            <div class="v-tabs"><span class="v-tabs__pill"></span><button data-vtab="preview" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Preview</button><button data-vtab="code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Code</button></div>
+            <button class="mini viewer__copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="label">Copy</span></button>
+          </div>
+          <div class="viewer__stage"><div class="acc" data-acc><div class="acc__item open"><button class="acc__q">Is Aura free?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button><div class="acc__a"><div class="in">Yes — MIT licensed, forever.</div></div></div><div class="acc__item"><button class="acc__q">Need a framework?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button><div class="acc__a"><div class="in">No. Plain HTML, CSS, one JS file.</div></div></div></div></div>
+          <div class="viewer__code"><pre><code>&lt;div class="acc" data-acc&gt;
+  &lt;div class="acc__item open"&gt;&lt;button class="acc__q"&gt;Is Aura free?&lt;svg…&gt;&lt;/button&gt;
+    &lt;div class="acc__a"&gt;&lt;div class="in"&gt;Yes&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
 </div>
 
 <footer class="foot">
   <div class="container">
     <div class="foot__inner">
-      <div style="max-width:260px"><a href="index.html" class="brand" style="margin-bottom:12px"><span class="mark">A</span>Aura</a><p style="color:var(--text-2);font-size:13.5px">A soft, friendly design system.</p></div>
+      <div style="max-width:260px"><a href="index.html" class="brand" style="margin-bottom:12px"><span class="mark">A</span>Aura</a><p style="color:var(--text-2);font-size:13.5px">A monochrome design system. Black, white, and one click from your clipboard.</p></div>
       <div class="foot__cols">
-        <div><h5>Pages</h5><a href="index.html">Home</a><a href="gradients.html">Gradients</a><a href="foundations.html">Foundations</a></div>
-        <div><h5>Resources</h5><a href="https://github.com/shendrev18-cmd/Aura-Design-System">GitHub</a></div>
+        <div><h5>Library</h5><a href="components.html">Components</a><a href="icons.html">Icons</a><a href="gradients.html">Gradients</a><a href="foundations.html">Foundations</a></div>
+        <div><h5>Resources</h5><a href="https://github.com/shendrev18-cmd/Aura-Design-System">GitHub</a><a href="index.html">Home</a></div>
       </div>
     </div>
   </div>
-  <div class="foot__bar"><span>© 2026 Aura — MIT licensed.</span><span>Built with Inter · soft UI</span></div>
+  <div class="foot__bar"><span>© 2026 Aura — MIT licensed.</span><span>Built with Inter · black &amp; white</span></div>
 </footer>
 
 <div class="modal__scrim" id="demoModal">
   <div class="modal" role="dialog" aria-modal="true" aria-label="Delete project">
     <h3>Delete project?</h3>
-    <p>This will permanently remove the project and everything in it. This can’t be undone.</p>
+    <p>This permanently removes the project and everything in it. This can’t be undone.</p>
     <div class="row"><button class="btn btn--secondary" data-modal-close>Cancel</button><button class="btn btn--primary" data-modal-close>Delete</button></div>
   </div>
 </div>
