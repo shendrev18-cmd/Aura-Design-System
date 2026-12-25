@@ -48,6 +48,8 @@
     if(save!==false){ try{ localStorage.setItem('aura-tint', JSON.stringify(t)); }catch(e){} }
     $$('[data-tint]').forEach(b=> b.setAttribute('aria-pressed', sameTint(b.__tint,t) ? 'true':'false'));
     $$('[data-tint-custom]').forEach(inp=>{ inp.value = hslToHex(t.h,t.s,t.l); });
+    const hex = t.s===0 ? 'Neutral' : hslToHex(t.h,t.s,t.l).toUpperCase();
+    $$('[data-tint-hex]').forEach(e=>{ e.textContent = hex; });
   }
   (function initTint(){
     let saved; try{ saved = JSON.parse(localStorage.getItem('aura-tint')); }catch(e){}
@@ -80,7 +82,21 @@
   $$('[data-navtint]').forEach(wrap=>{
     const btn = $('[data-navtint-btn]', wrap), pop = $('.nav-tint__pop', wrap);
     if(!btn || !pop) return;
-    function open(o){ pop.hidden = !o; btn.setAttribute('aria-expanded', o?'true':'false'); }
+    function place(){
+      /* phones: pin under the trigger as a fixed panel that always fits,
+         with the caret kept pointing at the trigger */
+      if(matchMedia('(max-width:640px)').matches){
+        const r = btn.getBoundingClientRect();
+        const w = Math.min(300, innerWidth - 24);
+        let left = Math.round(Math.min(Math.max(12, r.left + r.width/2 - w/2), innerWidth - 12 - w));
+        pop.style.position='fixed'; pop.style.top=(Math.round(r.bottom)+10)+'px';
+        pop.style.right='auto'; pop.style.left=left+'px'; pop.style.width=w+'px';
+        pop.style.setProperty('--caret', (r.left + r.width/2 - left)+'px');
+      } else {
+        pop.style.cssText=''; /* back to the CSS-driven desktop anchor */
+      }
+    }
+    function open(o){ if(o) place(); pop.hidden = !o; btn.setAttribute('aria-expanded', o?'true':'false'); }
     btn.addEventListener('click', e=>{ e.stopPropagation(); const willOpen = pop.hidden; open(willOpen); if(willOpen){ const f=$('.tint-sw[aria-pressed="true"],.tint-sw',pop); if(f) f.focus(); } });
     pop.addEventListener('click', e=>e.stopPropagation());
     $$('[data-tint],[data-tint-reset]', pop).forEach(el=>el.addEventListener('click',()=>open(false)));
