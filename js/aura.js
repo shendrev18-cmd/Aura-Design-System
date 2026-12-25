@@ -76,6 +76,17 @@
       else if(e.key==='ArrowLeft'||e.key==='ArrowUp'){ e.preventDefault(); items[(i-1+items.length)%items.length].focus(); }
     });
   });
+  /* compact tint popover in the nav */
+  $$('[data-navtint]').forEach(wrap=>{
+    const btn = $('[data-navtint-btn]', wrap), pop = $('.nav-tint__pop', wrap);
+    if(!btn || !pop) return;
+    function open(o){ pop.hidden = !o; btn.setAttribute('aria-expanded', o?'true':'false'); }
+    btn.addEventListener('click', e=>{ e.stopPropagation(); const willOpen = pop.hidden; open(willOpen); if(willOpen){ const f=$('.tint-sw[aria-pressed="true"],.tint-sw',pop); if(f) f.focus(); } });
+    pop.addEventListener('click', e=>e.stopPropagation());
+    $$('[data-tint],[data-tint-reset]', pop).forEach(el=>el.addEventListener('click',()=>open(false)));
+    document.addEventListener('click',()=>{ if(!pop.hidden) open(false); });
+    document.addEventListener('keydown', e=>{ if(e.key==='Escape' && !pop.hidden){ open(false); btn.focus(); } });
+  });
 
   /* ---------- Mobile top-nav menu ---------- */
   const nav = $('#nav'), burger = $('#burger');
