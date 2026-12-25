@@ -4,10 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Foundations — Aura</title>
-<meta name="description" content="Aura's design tokens: a black & white colour scale, shadows, radii, spacing and the Inter type scale. Click any value to copy.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="Aura's design tokens: a neutral colour scale, a live tint, shadows, radii, spacing and the type scale. Click any value to copy.">
 <link rel="stylesheet" href="css/aura.css">
 </head>
 <body>
@@ -68,12 +65,12 @@
   <main class="lib-main">
     <div class="page-head" style="text-align:left;padding:8px 0 24px">
       <h1 style="font-size:clamp(30px,4.6vw,44px)">Foundations</h1>
-      <p style="margin:0">The tokens under every component — black &amp; white, shadows, radii, spacing, type. Click a token to copy it.</p>
+      <p style="margin:0">The tokens under every component — colour, the tint, shadows, radii, spacing, type. Click a token to copy it.</p>
     </div>
 
     <div class="found-sec" id="colours">
       <h2>Colours</h2>
-      <p>A neutral black-to-white scale. These swatches follow the current theme.</p>
+      <p>A neutral black-to-white scale plus the live <b>tint</b> — these follow the current theme and your tint pick.</p>
       <div class="swatch-grid" id="colors"></div>
     </div>
 
@@ -100,12 +97,12 @@
 
     <div class="found-sec" id="type">
       <h2>Type scale</h2>
-      <p>Inter throughout — weight and size do the ranking.</p>
+      <p>ABC Oracle throughout — weight and size do the ranking.</p>
       <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--shadow-sm);padding:8px 24px">
         <div class="type-row"><span class="tag">48 / 600</span><span style="font-size:48px;font-weight:600;letter-spacing:-.035em">Display</span></div>
         <div class="type-row"><span class="tag">32 / 600</span><span style="font-size:32px;font-weight:600;letter-spacing:-.03em">Section heading</span></div>
         <div class="type-row"><span class="tag">20 / 600</span><span style="font-size:20px;font-weight:600;letter-spacing:-.02em">Card title</span></div>
-        <div class="type-row"><span class="tag">15 / 400</span><span style="font-size:15px">Body text — the default size, set in Inter at a comfortable line height.</span></div>
+        <div class="type-row"><span class="tag">15 / 400</span><span style="font-size:15px">Body text — the default size, set in ABC Oracle at a comfortable line height.</span></div>
         <div class="type-row"><span class="tag">13 / 500</span><span style="font-size:13px;color:var(--text-2);font-weight:500">Caption and supporting copy.</span></div>
       </div>
     </div>
@@ -116,14 +113,14 @@
 <footer class="foot">
   <div class="container">
     <div class="foot__inner">
-      <div style="max-width:260px"><a href="index.html" class="brand" style="margin-bottom:12px"><span class="mark">A</span>Aura</a><p style="color:var(--text-2);font-size:13.5px">A monochrome design system.</p></div>
+      <div style="max-width:260px"><a href="index.html" class="brand" style="margin-bottom:12px"><span class="mark">A</span>Aura</a><p style="color:var(--text-2);font-size:13.5px">A neutral, tintable design system.</p></div>
       <div class="foot__cols">
         <div><h5>Library</h5><a href="components.html">Components</a><a href="interactions.html">Interactions</a><a href="icons.html">Icons</a><a href="gradients.html">Gradients</a></div>
         <div><h5>Resources</h5><a href="https://github.com/shendrev18-cmd/Aura-Design-System">GitHub</a></div>
       </div>
     </div>
   </div>
-  <div class="foot__bar"><span>© 2026 Aura — MIT licensed.</span><span>Built with Inter · black &amp; white</span></div>
+  <div class="foot__bar"><span>© 2026 Aura — MIT licensed.</span><span>Built with ABC Oracle · tintable</span></div>
 </footer>
 
 <div class="toast" id="toast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 6"/></svg><span id="toastTxt">Done</span></div>
@@ -131,8 +128,8 @@
 <script>
 (function(){
   function color(name){ return '<div class="sw-card" data-copy="var('+name+')"><div class="chip" style="background:var('+name+')"></div><div class="lbl"><b>'+name.replace('--','')+'</b><span>'+name+'</span></div></div>'; }
-  document.getElementById('colors').innerHTML=['--bg','--card','--card-2','--inset','--soft','--border-2','--text-3','--text-2','--text','--accent'].map(color).join('');
-  var radii=[['--r-xs','10px'],['--r-sm','14px'],['--r','20px'],['--r-lg','26px'],['--r-full','pill']];
+  document.getElementById('colors').innerHTML=['--bg','--card','--card-2','--inset','--soft','--border-2','--text-3','--text-2','--text','--accent','--brand'].map(color).join('');
+  var radii=[['--r-xs','9px'],['--r-sm','12px'],['--r','16px'],['--r-lg','20px'],['--r-full','pill']];
   document.getElementById('radii-grid').innerHTML=radii.map(function(r){return '<div class="sw-card" data-copy="var('+r[0]+')"><div class="chip" style="background:var(--inset);display:grid;place-items:center"><div style="width:52px;height:52px;background:var(--accent);border-radius:var('+r[0]+')"></div></div><div class="lbl"><b>'+r[0].replace('--','')+'</b><span>'+r[1]+'</span></div></div>';}).join('');
   var sp=[['--sp-1','4px'],['--sp-2','8px'],['--sp-3','12px'],['--sp-4','16px'],['--sp-5','24px'],['--sp-6','32px'],['--sp-7','48px'],['--sp-8','72px']];
   document.getElementById('spacing-list').innerHTML=sp.map(function(s){return '<div class="sw-card" data-copy="var('+s[0]+')" style="display:flex;align-items:center;gap:16px;padding:12px 16px"><div style="height:16px;width:'+s[1]+';background:var(--accent);border-radius:4px;flex-shrink:0"></div><b style="font-size:13px">'+s[0].replace('--','')+'</b><span style="font-size:12px;color:var(--text-3);font-family:ui-monospace,Menlo,monospace;margin-left:auto">'+s[1]+'</span></div>';}).join('');
