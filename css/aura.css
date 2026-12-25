@@ -778,3 +778,13 @@ code,kbd,samp,pre,.viewer__code pre,.comp__code pre,.type-row .tag,
   padding:5px 10px;border-radius:var(--r-full);transition:color var(--dur) var(--ease),background var(--dur) var(--ease)}
 .nav-tint__reset svg{width:13px;height:13px}
 .nav-tint__reset:hover{color:var(--text);background:var(--soft)}
+
+/* ---------- Very small phones: keep the nav row within 320px ---------- */
+@media(max-width:400px){
+  .nav__bar{gap:10px;padding-left:14px;padding-right:14px}
+  .brand{font-size:16px;gap:8px}
+  .nav__right{gap:6px}
+  .nav__right .tt{width:36px;height:36px}
+  .nav__right .btn--sm{height:36px;padding:0 13px;font-size:13px}
+  .burger{width:36px;height:36px}
+}
